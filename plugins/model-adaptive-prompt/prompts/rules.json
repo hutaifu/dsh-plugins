@@ -1,0 +1,27 @@
+[
+  {
+    "comment": "DeepSeek V4.1 / 1214：重点压缩工具往返和无效展开",
+    "match": ["deepseek-v4.1", "deepseek_v4.1", "deepseek1214", "deepseek-1214", "v4.1"],
+    "file": "deepseek-v41.md"
+  },
+  {
+    "comment": "DeepSeek 其他模型",
+    "match": ["deepseek"],
+    "file": "deepseek.md"
+  },
+  {
+    "comment": "GLM 系模型",
+    "match": ["glm"],
+    "file": "glm.md"
+  },
+  {
+    "comment": "Claude 系模型",
+    "match": ["claude"],
+    "file": "claude-discipline.md"
+  },
+  {
+    "comment": "GPT/OpenAI 系模型",
+    "match": ["gpt", "codex", "o3", "o4"],
+    "file": "gpt.md"
+  }
+]
