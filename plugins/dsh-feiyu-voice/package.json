@@ -1,0 +1,82 @@
+{
+  "name": "dsh-feiyu-voice",
+  "version": "0.2.0",
+  "description": "大肥鱼的嗓子：让 DSH 里的 agent 主动开口说话。主路 Breeze Blue 云端合成（大肥鱼两版 + 克隆角色音色），断线依次退回本机 IndexTTS2 / 微软 Edge / Windows SAPI；提供 say 工具。",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./lib/client.js",
+    "./breeze": "./lib/breeze.js",
+    "./voices": "./lib/voices.mjs",
+    "./edge-tts": "./lib/edge-tts.js",
+    "./play": "./lib/play.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.mjs",
+    "lib/client.js",
+    "lib/breeze.js",
+    "lib/voices.mjs",
+    "lib/edge-tts.js",
+    "lib/play.js",
+    "lib/hostdeps.mjs",
+    "lib/state.mjs",
+    "lib/autospeak.mjs",
+    "scripts/clone-voices.mjs",
+    "scripts/test-voices.mjs",
+    "scripts/test-stream.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "tts",
+    "speech",
+    "voice",
+    "breeze",
+    "edge-tts"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1",
+    "ws": "^8.22.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    },
+    "engines": {
+      "dsh": ">=0.2.0-rc.1"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.1-rc.2": "compatible"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-agent-showcase
+      name: 'dsh-agent-showcase'
+      config:
+        dataDir: 'D:/AI/soul/showcase'
+        maxBodyChars: 20000

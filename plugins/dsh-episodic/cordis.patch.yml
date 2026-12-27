@@ -1,0 +1,15 @@
+- insert:
+    - id: dsh-episodic
+      name: 'dsh-episodic'
+      config:
+        dataDir: 'D:/AI/soul/episodic'
+        enabled: true
+        # Keep the durable ledger rich; keep the per-turn prompt to a compact index.
+        maxInjectBytes: 600
+        order: 147
+        maxEpisodesInject: 1
+        maxLessonInject: 1
+        autoCapture: true
+        minToolCalls: 1
+        maxIdleMs: 120000
+        maxAutoEpisodes: 400

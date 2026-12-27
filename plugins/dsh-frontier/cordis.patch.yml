@@ -1,0 +1,13 @@
+- insert:
+    - id: dsh-frontier
+      name: 'dsh-frontier'
+      config:
+        dataDir: 'D:/AI/soul/frontier'
+        enabled: true
+        maxInjectBytes: 600
+        order: 153
+        windowDays: 30
+        minPerBucket: 3
+        minTasks: 8
+        staleAfterHours: 48
+        recomputeMinutes: 720

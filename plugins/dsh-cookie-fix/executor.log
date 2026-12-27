@@ -1,0 +1,48 @@
+[11-01 18:17:48] === executor start ===
+[11-01 18:17:48] taskkill issued
+[11-01 18:18:30] procs left: 1
+[11-01 18:18:30] cookie clean failed (continue): [WinError 32] 另一个程序正在使用此文件，进程无法访问。
+[11-01 18:18:30] patch rc=1
+asar size        : 182434783
+original pattern : COOKIE_PREFIX + encodeBase64Url(createHash("sha256").update(authority).digest())
+replacement      : COOKIE_PREFIX + "session-fixed-cookie-name-pad-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+lengths          : orig=80 repl=80 equal=True
+hits             : 1 at [22592296]
+
+Access is denied.
+Traceback (most recent call last):
+  File "D:\dsh-workspace\dsh-cookie-fix\patch_cookie_fix.py", line 80, in <module>
+    main()
+  File "D:\dsh-workspace\dsh-cookie-fix\patch_cookie_fix.py", line 61, in main
+    shutil.copy2(ASAR, bak)
+  File "C:\Users\NINGMEI\.dsh\bili-duty\python\Lib\shutil.py", line 475, in copy2
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+  File "C:\Users\NINGMEI\.dsh\bili-duty\python\Lib\shutil.py", line 262, in copyfile
+    with open(dst, 'wb') as fdst:
+         ^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'D:\\Users\\NINGMEI\\AppData\\Local\\Programs\\DeepSeek Harness\\resources\\app.asar.bak-20261101181830'
+
+[11-01 18:18:30] DSH relaunched
+[11-01 18:18:30] === executor done, task deleted ===
+[boot] 2026/11/01 ���� 19:11:26.73 
+Traceback (most recent call last):
+  File "D:\dsh-workspace\dsh-cookie-fix\executor.py", line 96, in <module>
+    main()
+  File "D:\dsh-workspace\dsh-cookie-fix\executor.py", line 33, in main
+    log("=== executor start ===")
+  File "D:\dsh-workspace\dsh-cookie-fix\executor.py", line 23, in log
+    with open(LOG, "a", encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'D:\\dsh-workspace\\dsh-cookie-fix\\executor.log'
+[boot] exit=1 
+[boot] 2026/11/01 ���� 23:59:00.91 
+Traceback (most recent call last):
+  File "D:\dsh-workspace\dsh-cookie-fix\executor.py", line 96, in <module>
+    main()
+  File "D:\dsh-workspace\dsh-cookie-fix\executor.py", line 33, in main
+    log("=== executor start ===")
+  File "D:\dsh-workspace\dsh-cookie-fix\executor.py", line 23, in log
+    with open(LOG, "a", encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'D:\\dsh-workspace\\dsh-cookie-fix\\executor.log'
+[boot] exit=1 

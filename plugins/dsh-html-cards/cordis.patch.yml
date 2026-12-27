@@ -1,0 +1,10 @@
+# dsh-html-cards bundle patch
+# 把卡片渲染插件插进 profile 的插件树。
+# 安装：dsh plugin --profile <profile> add <本包路径>
+#
+# config.enabled: false 时只装不改协议（浏览器侧开关仍然可用）
+- insert:
+    - id: html-cards
+      name: dsh-html-cards
+      config:
+        enabled: true

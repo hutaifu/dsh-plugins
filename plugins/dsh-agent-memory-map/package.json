@@ -1,0 +1,10 @@
+{
+  "name": "dsh-agent-memory-map",
+  "version": "0.1.0",
+  "description": "记忆星图：只读聚合 stance/people/creation/interest 四份账本，支持搜索、体检（快忘了/被推翻/矛盾）、导出自包含 HTML 星图。",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" }, "engines": { "dsh": ">=0.2.0-rc.1" } },
+  "license": "MIT"
+}

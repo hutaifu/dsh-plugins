@@ -1,0 +1,30 @@
+{
+  "name": "dsh-inject-audit",
+  "version": "0.1.0",
+  "description": "注入块出处审计与按成本回收度量：每轮记录谁往 system prompt 塞了什么块（字节、指纹、首句），事后用免费的字面判据核对回答有没有用上，产出浪费字节排名、死重与趋势，把插件瘦身从猜测换成证据。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node test.mjs"
+  },
+  "license": "MIT"
+}

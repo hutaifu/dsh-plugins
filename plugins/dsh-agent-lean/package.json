@@ -1,0 +1,48 @@
+{
+  "name": "dsh-agent-lean",
+  "version": "0.1.0",
+  "description": "「精简模式」——一个新 agent preset：每步只带状态卡与最近几条事件，历史折叠加路牌。只在选中该模式的会话里生效。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./agent": "./agent.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "agent.js",
+    "card.js",
+    "fold.js",
+    "test/self-test.mjs",
+    "test/host-sim.mjs",
+    "test/diff.js",
+    "test/preset-diff.mjs",
+    "test/preset-diff-selftest.mjs",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "agent-preset",
+    "context",
+    "lean"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "author": "dsh-agent-organs contributors"
+}

@@ -1,0 +1,35 @@
+{
+  "name": "dsh-agent-toolfold",
+  "version": "0.1.1",
+  "description": "Tool folding: keeps a compact always-on list of folded tools in the prompt and reveals each tool's full schema on demand via a tool_reveal tool.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "fold.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "tools",
+    "context",
+    "token"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

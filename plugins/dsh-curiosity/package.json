@@ -1,0 +1,29 @@
+{
+  "name": "dsh-curiosity",
+  "version": "0.3.3",
+  "description": "内驱力/好奇心：只读扫描预测未核对、低置信因果、待审经验与兴趣热点，长出可挑的探索候选；不规划不执行。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

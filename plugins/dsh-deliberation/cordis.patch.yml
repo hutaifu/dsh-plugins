@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-deliberation
+      name: 'dsh-deliberation'
+      config:
+        dataDir: 'D:/AI/soul/deliberation'
+        enabled: true
+        maxInjectBytes: 1000
+        order: 144
+        minVoicesForConsensus: 2
+        maxVoices: 8
+        outcomesHub: 'D:/AI/memory/hub'

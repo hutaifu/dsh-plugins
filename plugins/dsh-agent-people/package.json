@@ -1,0 +1,20 @@
+{
+  "name": "dsh-agent-people",
+  "version": "0.1.0",
+  "description": "她认识的人：把对话里「谁说的、说过什么、她怎么想他」按人归成档案，只记发生过什么，不给好感度打分；判断钉在材料上，只数不写靠行为门槛。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "engines": {
+      "dsh": ">=0.2.0-rc.1"
+    }
+  },
+  "license": "MIT"
+}

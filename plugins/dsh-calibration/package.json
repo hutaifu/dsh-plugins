@@ -1,0 +1,31 @@
+{
+  "name": "dsh-calibration",
+  "version": "0.2.7",
+  "description": "元认知置信度校准：记录自己下的判断及其置信度，事后核对对错，算出校准度与 Brier 分，让智能体知道自己的判断到底准不准，并据此调整表达。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

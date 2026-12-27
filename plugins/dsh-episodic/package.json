@@ -1,0 +1,29 @@
+{
+  "name": "dsh-episodic",
+  "version": "0.3.0",
+  "description": "情节记忆 v0.3：把「这次情境→做了什么→结果如何→学到什么」记成带结果标签的结构化经验 + 分层写入门禁（情景自由落盘 / 知识要反思 / 结构要证据 / 自我要授权）+ episodic_verify 复核；未复核的高层记忆在注入里被点名，别当事实用。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "dsh-mic",
+  "version": "0.1.0",
+  "description": "听我说话：常驻麦克风转写，写进 DSH 的聊天流。和 see-now（听电脑声音）是两条独立管道，可以同时开。",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.mjs",
+    "lib/client.js",
+    "lib/state.mjs",
+    "lib/capture.mjs",
+    "mic.py",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "microphone", "asr", "voice-input"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    },
+    "engines": {
+      "dsh": ">=0.2.0-rc.1"
+    }
+  }
+}

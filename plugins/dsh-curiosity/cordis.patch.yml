@@ -1,0 +1,19 @@
+- insert:
+    - id: dsh-curiosity
+      name: 'dsh-curiosity'
+      config:
+        dataDir: 'D:/AI/soul/curiosity'
+        enabled: true
+        maxInjectBytes: 900
+        order: 132
+        maxGapsInject: 3
+        autoCapture: true
+        maxAutoGaps: 20
+        planDir: 'D:/AI/soul/plan'
+        episodicDir: 'D:/AI/soul/episodic'
+        staleDays: 14
+        sources:
+          predictfb: 'D:/AI/soul/predictfb/predictions.jsonl'
+          worldmodel: 'D:/AI/soul/worldmodel/edges.jsonl'
+          consolidate: 'D:/AI/soul/consolidate/proposals.jsonl'
+          interest: 'D:/AI/soul/interest/events.jsonl'

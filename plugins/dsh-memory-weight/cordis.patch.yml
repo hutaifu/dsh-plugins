@@ -1,0 +1,20 @@
+- insert:
+    - id: dsh-memory-weight
+      name: 'dsh-memory-weight'
+      config:
+        dataDir: 'D:/AI/soul/memweight'
+        enabled: true
+        injectSelf: false
+        maxInjectBytes: 1000
+        order: 150
+        reinforce: 0.1
+        decayRate: 0.02
+        maxWeight: 3.0
+        minWeight: 0.05
+        fuseThreshold: 0.65
+        topInject: 5
+        recallMax: 8
+        sources:
+          episodic: 'D:/AI/soul/episodic/episodes.jsonl'
+          selfmodel: 'D:/AI/soul/selfmodel/selfmodel.jsonl'
+          world: 'D:/AI/soul/worldmodel/nodes.jsonl'

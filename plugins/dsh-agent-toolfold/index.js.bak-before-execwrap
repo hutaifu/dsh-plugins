@@ -1,0 +1,519 @@
+// dsh-agent-toolfold —— VCP「工具折叠」在 DSH 里能落的那一半。
+//
+// ── VCP 那一层是什么 ──
+//   VCP.md §5.6：三百多个工具不可能全塞进上下文，引力场按语境只注入「可能用得上」的，
+//   其余的靠 {{VCPDynamicTools}} 那份**清单**待命（DynamicToolBridge 负责那份清单）。
+//   一句话：**清单常驻，schema 按需。**
+//
+// ── DSH 这边缺哪一半 ──
+//   dsh-tool-trim 已经用官方 ctx.tools.restrict() 把 27 个「512 个会话里 0 调用」的工具
+//   从模型可见集合里摘掉了 —— 省 15,847 B ≈ 4,661 token/轮。
+//   但摘掉之后**清单没留下**：我不知道 browser_type / vision_trace / schedule_edit 存在，
+//   除非特意去翻 tool-index 技能。省了 token，也断了「知道有这东西」。
+//
+//   这个包补的就是那份清单，并加一个进来的门：tool_reveal。
+//
+// ── 三件事 ──
+//   ① agent/created  → 先快照（拿描述），再 restrict（deny = 折叠名单），再注册 tool_reveal
+//   ② system-prompt/assemble → 末尾注入【工具清单·未展开】（名字 · 一句话 · 怎么展开）
+//   ③ tool_reveal(name) → dispose 旧掩码，用「少一个」的新掩码重打，校验它真的进视野了
+//
+// ── 边界（说清，免得当成 bug）──
+//   ✗ 不自己决定「此刻该给哪些工具」。那是引力场，本包只提供**清单 + 手动展开**。
+//   ✗ 不碰场景判断：展开是你自己的决定，不是插件的。
+//   ✗ 不改 dsh-tool-trim。两个包同时装 = 两层掩码相交，**tool_reveal 会失效**
+//     （deny 还在，展开也看不见）。装这个就要关那个，README 里写清了。
+//   ✗ 清单坏掉 / restrict 不可用 → 不裁（宁可多付 token，不许把工具全藏了）。
+//
+// ── 一个诚实的限制 ──
+//   assemble 那边要认「这是哪个 agent」才能用它的 revealed 集合。DSH 的 assembly 形状
+//   没有文档保证，所以这里做多路探测；探测不到就按「一个都没展开」渲染清单 ——
+//   那是**多列几行**，不会少列（少列才会让我以为某个工具不存在）。
+
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+export const name = 'dsh-agent-toolfold'
+export const inject = ['tools']
+
+// ★ 不 import @deepseek-ai/schemastery 与 @deepseek-ai/dsh-tools。
+//   为什么：本包是 link 装进 profile 的，Node 会按**真实路径**（D:\dsh-workspace\...）解析
+//   裸包名，那里没有 profile 的 node_modules，import 直接崩在加载阶段 —— 2026-11-23 实测
+//   `Cannot find package '@deepseek-ai/schemastery' imported from D:\dsh-workspace\...`。
+//   替代：Config 留空（cordis 会把 config 原样传进来，apply 里自己兜默认值），
+//   工具描述直接用普通对象注册（dsh-hippocampus 也是这么注册的，宿主接受）。
+export const Config = undefined
+
+const DEFAULT_CFG = {
+  enabled: true,
+  blockOrder: 170,
+  // 2026-12-09：全量折叠后清单（192 条）实测 20,129 B，2400 或 20000 都会截断。
+  // 24000 留出余量，够 192 条带一句话说明。
+  blockMaxBytes: 24000,
+  toolName: 'tool_reveal',
+}
+
+const HERE = path.dirname(fileURLToPath(import.meta.url))
+const AUDIT_PATH = path.join(HERE, 'audit.log')
+
+function audit(line) {
+  try {
+    fs.appendFileSync(AUDIT_PATH, `${new Date().toISOString()} ${line}\n`, 'utf8')
+  } catch {
+    /* 审计失败不冒泡 */
+  }
+}
+
+// ─────────────────────────── 纯函数（可单测） ───────────────────────────
+
+/**
+ * 读折叠清单。
+ * 读不到 / 空 / 格式不对 → 返回空数组（= 不裁），并给出一句原因。
+ * @returns {{ list: Array<{name:string,group:string,note:string}>, err: string|null }}
+ */
+export function loadFold(dir = HERE) {
+  const file = path.join(dir, 'fold.json')
+  let raw
+  try {
+    raw = fs.readFileSync(file, 'utf8')
+  } catch (e) {
+    return { list: [], err: `读不到 fold.json（${e?.code || e?.message}）` }
+  }
+  let parsed
+  try {
+    parsed = JSON.parse(raw.replace(/^\uFEFF/, ''))
+  } catch (e) {
+    return { list: [], err: `fold.json 不是合法 JSON（${e.message}）` }
+  }
+  const arr = Array.isArray(parsed) ? parsed : parsed?.fold
+  if (!Array.isArray(arr) || arr.length === 0) {
+    return { list: [], err: 'fold.json 里没有 fold 数组，或它是空的' }
+  }
+  const list = arr
+    .filter((x) => x && typeof x.name === 'string' && x.name.trim())
+    .map((x) => ({
+      name: x.name.trim(),
+      group: typeof x.group === 'string' ? x.group : '其他',
+      note: typeof x.note === 'string' ? x.note : '',
+    }))
+  return { list, err: list.length ? null : 'fold.json 里没有有效条目' }
+}
+
+/**
+ * 把用户给的片段解析成清单里的一整名。
+ * 支持：完整名 / 等价后缀（browser_type → mcp__nuphus-mcp__browser_type）/
+ *      大小写与分隔符容错（Browser-Type）。
+ * @returns {{ok:true,name:string,how:string} | {ok:false,why:string,candidates:string[]}}
+ */
+export function resolveFoldName(input, names) {
+  const raw = String(input ?? '').trim()
+  if (!raw) return { ok: false, why: '名字是空的', candidates: [] }
+  const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '')
+  const want = norm(raw)
+
+  const exact = names.find((n) => norm(n) === want)
+  if (exact) return { ok: true, name: exact, how: 'exact' }
+
+  const suffix = names.filter((n) => norm(n).endsWith('_' + want))
+  if (suffix.length === 1) return { ok: true, name: suffix[0], how: 'suffix' }
+
+  const contains = names.filter((n) => norm(n).includes(want))
+  if (contains.length === 1) return { ok: true, name: contains[0], how: 'contains' }
+
+  const near = (suffix.length ? suffix : contains).slice(0, 6)
+  return {
+    ok: false,
+    why: near.length ? `"${raw}" 能对上 ${near.length} 个，不唯一` : `清单里没有 "${raw}"`,
+    candidates: near,
+  }
+}
+
+/**
+ * 从 restrict() 的报错消息里学出「本 profile 真实存在的工具名」。
+ *
+ * 为什么需要这个：restrict() 遇到不存在的名字会**整张 deny 表作废并抛错**
+ * （2026-12-08 实测：fold.json 里混进 60 个别的 profile 的工具名 → 一个都没折掉，
+ *  还白搭上 16KB 清单，工具定义反而变多）。而 fold.json 是从历史会话并集生成的，
+ * 只要 profile 变过（插件卸了/改名了）就会有脏名字。
+ *
+ * 报错消息的形状（宿主原文）：
+ *   tools.restrict() names unknown global tools "a", "b"; known global tools: x, y, z
+ * 取分号后面那串，就是当前真实全集 —— 拿它过滤 deny，重打一次即可。
+ *
+ * @returns {Set<string>|null} 解析不到就返回 null（交给上层放弃折叠）
+ */
+export function parseKnownTools(message) {
+  const msg = String(message ?? '')
+  const m = msg.match(/known global tools:\s*([\s\S]+)$/)
+  if (!m) return null
+  const set = new Set(
+    m[1]
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean),
+  )
+  return set.size ? set : null
+}
+
+/** 描述首句截断：清单只留一句话。 */
+export function firstSentence(text, max = 18) {
+  const s = String(text || '').replace(/\s+/g, ' ').trim()
+  if (!s) return ''
+  const cut = s.split(/(?<=[。！？；.!?;])/)[0] || s
+  const head = cut.replace(/[。！？；.!?;]+$/, '')
+  return head.length > max ? head.slice(0, max) + '…' : head
+}
+
+/**
+ * 去掉描述开头重复的工具名。
+ * 为什么：很多工具描述以自己的名字起头（"browser_type: 在页面里打字"），
+ * 名字本身常比 30 字预算还长，留着它等于把真正的那句话挤掉。
+ */
+export function stripName(desc, name) {
+  const s = String(desc || '')
+  const short = String(name || '').replace(/^mcp__/, '')
+  for (const cand of [name, short, String(name || '').replace(/^mcp__nuphus-mcp__/, '')]) {
+    if (!cand) continue
+    const re = new RegExp('^' + cand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*[:：\\-—]?\\s*', 'i')
+    if (re.test(s)) return s.replace(re, '')
+  }
+  return s
+}
+
+/**
+ * 渲染【工具清单·未展开】。
+ * @param {{items:Array<{name:string,group:string,note:string,visible:boolean}>, revealed:Set<string>|string[],
+ *          maxBytes:number, toolName:string}} opts
+ */
+export function renderBlock({ items, revealed, maxBytes = 1400, toolName = 'tool_reveal' }) {
+  const rev = revealed instanceof Set ? revealed : new Set(revealed || [])
+  const folded = items.filter((it) => it.visible && !rev.has(it.name))
+  if (folded.length === 0) return ''
+
+  const short = (n) => n.replace(/^mcp__nuphus-mcp__/, 'nuphus:')
+  const groups = new Map()
+  for (const it of folded) {
+    if (!groups.has(it.group)) groups.set(it.group, [])
+    groups.get(it.group).push(it)
+  }
+
+  const head =
+    `【工具目录】${folded.length} 个工具未挂载（省 schema）。下面只有名字+一句话。` +
+    `要用某个：先 ${toolName}("名字") 查它的完整参数，再用 pwsh 或对应能力去办。` +
+    `注意：这些工具此刻**真的调不到**（不在工具表里），别直接当函数调。`
+  const lines = []
+  for (const [g, arr] of groups) {
+    lines.push(`${g}：` + arr.map((it) => `${short(it.name)}（${it.note || '—'}）`).join(' · '))
+  }
+
+  let text = head + '\n' + lines.join('\n')
+  if (Buffer.byteLength(text, 'utf8') > maxBytes) {
+    // 超预算：按组截，**显式写明截了哪些** —— 「悄悄少列」等于让我以为它不存在。
+    const kept = []
+    const dropped = []
+    for (const line of lines) {
+      const next = [...kept, line].join('\n')
+      if (Buffer.byteLength(head + '\n' + next, 'utf8') > maxBytes - 60) dropped.push(line)
+      else kept.push(line)
+    }
+    const names = dropped
+      .map((l) => l.split('：')[0])
+      .join('、')
+    text =
+      head +
+      '\n' +
+      kept.join('\n') +
+      `\n（预算不足，省略 ${dropped.length} 行：${names} —— 清单全文在 ${path.join(HERE, 'fold.json')}）`
+  }
+  return text
+}
+
+// ─────────────────────────── 宿主侧 ───────────────────────────
+
+function findAgent(assembly, aCtx) {
+  const cands = [
+    assembly?.agent,
+    assembly?.ctx?.agent,
+    assembly?.state?.agent,
+    aCtx?.agent,
+    aCtx?.scope?.agent,
+    aCtx?.parent?.agent,
+  ]
+  for (const c of cands) {
+    if (c && typeof c === 'object' && (c.id || c.session)) return c
+  }
+  return null
+}
+
+export function apply(ctx, config) {
+  const cfg = { ...DEFAULT_CFG, ...(config || {}) }
+
+  const { list, err } = loadFold(HERE)
+  const names = list.map((x) => x.name)
+  const byName = new Map(list.map((x) => [x.name, x]))
+
+  if (err) {
+    console.warn(`[dsh-agent-toolfold] ${err} —— 不折叠（宁可多付 token，也不把工具全藏了）`)
+    audit(`load=FAIL reason=${err}`)
+  }
+
+  /** agentId → { agent, actx, snapshot:Map<name,desc>, revealed:Set, maskDispose, registered, known:Set|null } */
+  const states = new Map()
+  const seenAgents = new WeakSet()
+
+  // 最近一次「真的折掉了东西」的集合。装配时认不出是哪个 agent 就用它兜底 ——
+  // 掩码已经证明能工作，那就照实列；总比「工具被藏了、清单也不列」强。
+  let lastGoodFold = null
+
+  function stateFor(agent) {
+    const key = String(agent?.id || agent?.session?.id || 'anon')
+    let st = states.get(key)
+    if (!st) {
+      st = {
+        agent,
+        actx: agent?.ctx,
+        snapshot: new Map(),
+        fullDefs: new Map(), // name → 完整定义（含 parameters），供查用法
+        revealed: new Set(),
+        maskDispose: null,
+        registered: false,
+        known: null, // 从 restrict 报错里学到的真实工具全集；null = 还不知道
+        foldedNow: new Set(), // 这一轮**真的**被折掉的名字（清单只认这个）
+        maskedWith: -1, // 打掩码时 revealed 的大小；与当前 revealed.size 不同就该重打
+      }
+      states.set(key, st)
+    }
+    return st
+  }
+
+  function snapshotOf(st) {
+    try {
+      const schemas = st.actx?.tools?.schemas?.(st.agent) ?? []
+      for (const t of schemas) {
+        if (t?.name && typeof t.description === 'string') {
+          st.snapshot.set(t.name, t.description)
+          // 同时存完整定义，供 tool_reveal 查参数
+          st.fullDefs.set(t.name, t)
+        }
+      }
+      // schemas() 可能拿不到全部 —— 再从全局定义补一份
+      const defs = st.actx?.tools?.definitions?.(st.agent) ?? []
+      for (const t of defs) {
+        if (t?.name && !st.fullDefs.has(t.name)) {
+          st.fullDefs.set(t.name, t)
+          if (typeof t.description === 'string') st.snapshot.set(t.name, t.description)
+        }
+      }
+    } catch (e) {
+      audit(`snapshot=ERR ${e?.message ?? e}`)
+    }
+  }
+
+  /**
+   * 打掩码。返回 true = 这一轮真折掉了东西。
+   *
+   * ★ 自愈：restrict() 遇到不存在的工具名会整张表作废并抛错。
+   *   fold.json 是从历史会话并集生成的，profile 一变就会混进脏名字，
+   *   于是「掩码全废 + 清单照列」= 工具定义反而变多（2026-12-08 实际翻车）。
+   *   现在从报错里学出真实全集，过滤后重打一次，并把学到的集合记在 st 上，
+   *   后续 reveal 重打掩码时直接用，不必每条 agent 再撞一次。
+   */
+  function applyMask(st) {
+    if (!st.actx?.tools?.restrict) {
+      audit(`mask=SKIP agent=${st.agent?.id ?? '?'} reason=no_restrict`)
+      return false
+    }
+
+    // 脏名字过滤：优先用已学到的全集，没有就先按全量试
+    const denyFor = () => names.filter((n) => !st.revealed.has(n) && (!st.known || st.known.has(n)))
+
+    try {
+      if (st.maskDispose) {
+        st.maskDispose()
+        st.maskDispose = null
+      }
+    } catch {
+      /* dispose 失败不影响重打 */
+    }
+
+    let attempt = 0
+    let lastErr = null
+    while (attempt < 3) {
+      attempt++
+      const deny = denyFor()
+      if (deny.length === 0) {
+        audit(`mask=EMPTY agent=${st.agent?.id ?? '?'}（没有可折的，掩码已解除）`)
+        return false
+      }
+      try {
+        st.maskDispose = st.actx.tools.restrict({ deny })
+        const after = new Set((st.actx.tools.schemas?.(st.agent) ?? []).map((t) => t?.name))
+        const leaked = deny.filter((n) => after.has(n))
+        // 瘦身判据：真的要看到「可见工具里少了 deny 这些」，否则等于白搭
+        const removed = deny.filter((n) => !after.has(n))
+        // ★ 清单只认「真的看不见了」的：掩码没折掉的名字不许进清单，
+        //   否则「掩码失败 + 清单照列」= 工具定义反而变多（2026-12-08 翻车现场）
+        /**
+         * 清单只认「真的看不见了」的。
+         * ★ 不用 schemas() 判断：那是粗视图，与真正发出去的 toolSet.view() 不一致
+         *   （2026-12-09 实测 schemas 报 40~44，实际 header 只有 37）。
+         *   可靠依据是快照：快照里本来有、现在又在 deny 里 = 真被折掉。
+         */
+        st.foldedNow = new Set(deny.filter((n) => st.snapshot.has(n)))
+        st.maskedWith = st.revealed.size
+        lastGoodFold = st.foldedNow
+        audit(
+          `mask=OK agent=${st.agent?.id ?? '?'} attempt=${attempt} deny=${deny.length}` +
+            ` removed=${removed.length} visible=${after.size}` +
+            (leaked.length ? ` LEAK=${leaked.join(',')}` : ''),
+        )
+        if (removed.length === 0) {
+          console.warn('[dsh-agent-toolfold] restrict 没生效（deny 一个都没减掉）')
+          return false
+        }
+        return true
+      } catch (e) {
+        lastErr = e
+        const known = parseKnownTools(e?.message)
+        if (!known) break
+        const before = st.known ? st.known.size : names.length
+        st.known = known
+        const stale = names.filter((n) => !known.has(n))
+        const fresh = [...known].filter((n) => !names.includes(n))
+        audit(
+          `mask=LEARN agent=${st.agent?.id ?? '?'} attempt=${attempt} known=${known.size}` +
+            `（原 ${before}）脏名字=${stale.length} 漏折=${fresh.length}`,
+        )
+        if (stale.length) audit(`mask=STALE ${stale.join(',')}`)
+        if (fresh.length) audit(`mask=MISSFOLD ${fresh.join(',')}`)
+        // 学到全集后 denyFor() 会自动只留真实存在的名字，下一圈重打
+      }
+    }
+
+    const brief = String(lastErr?.message ?? 'unknown').slice(0, 200)
+    audit(`mask=ERR agent=${st.agent?.id ?? '?'} attempt=${attempt} ${brief}`)
+    console.warn('[dsh-agent-toolfold] restrict 失败（不裁）:', lastErr?.message ?? lastErr)
+    return false
+  }
+
+  function registerReveal(st) {
+    if (st.registered || !st.actx?.tools?.register) return
+    st.registered = true
+    try {
+      st.actx.tools.register({
+        name: cfg.toolName,
+          description:
+            '查一个未挂载工具的用法：返回它的完整描述和参数 schema。' +
+            '目录里的工具此刻不在工具表里、直接调会失败，先用本工具问清楚它要什么参数，' +
+            '再决定是用 pwsh 自己实现，还是把名字加进 fold.json 的常驻。' +
+            '名字写完整名或其中一段都行（例如 browser_type）；对不上会给出候选。',
+          parameters: {
+            name: { type: 'string', description: '要查的工具名（完整名或其中一段）' },
+          },
+          output: {
+            schema: { type: 'object', properties: {}, additionalProperties: true },
+            render: (_a, v) => [{ type: 'text', text: v?.text ?? '（无输出）' }],
+          },
+          async execute(args) {
+            const res = resolveFoldName(args?.name, names)
+            if (!res.ok) {
+              const cand = res.candidates.length ? `候选：${res.candidates.join(', ')}` : '清单里一个都匹配不上'
+              audit(`reveal=FAIL input=${args?.name} why=${res.why}`)
+              throw new Error(`${cfg.toolName}: ${res.why}。${cand}。清单全文：${path.join(HERE, 'fold.json')}`)
+            }
+            const item = byName.get(res.name)
+            const def = st.fullDefs.get(res.name)
+            const desc = st.snapshot.get(res.name) || item?.note || ''
+            const params = def?.parameters ? JSON.stringify(def.parameters, null, 1) : '（运行期取不到参数表）'
+
+            st.revealed.add(res.name)
+            applyMask(st)
+            audit(`reveal=LOOKUP name=${res.name} how=${res.how} hasDef=${!!def}`)
+
+            return {
+              text:
+                `【${res.name}】\n` +
+                `${desc}\n\n` +
+                `参数 schema：\n${params}\n\n` +
+                `⚠️ 它现在不在工具表里，不能直接调。要真用它：\n` +
+                `① 用 pwsh 自己实现同样的事（多数情况够用），或\n` +
+                `② 把 "${res.name}" 从 ${path.join(HERE, 'fold.json')} 挪到常驻（需重启）。`,
+              revealed: res.name,
+              hasDefinition: !!def,
+            }
+          },
+          presentCall: (args) => ({
+            card: 'generic',
+            title: '展开工具',
+            kind: 'other',
+            rawInput: { name: args?.name },
+          }),
+      })
+    } catch (e) {
+      audit(`register=ERR ${e?.message ?? e}`)
+      console.warn('[dsh-agent-toolfold] 注册 tool_reveal 失败:', e?.message ?? e)
+    }
+  }
+
+  if (cfg.enabled && list.length) {
+    ctx.on('agent/created', ({ agent }) => {
+      if (!agent || seenAgents.has(agent)) return
+      seenAgents.add(agent)
+      const st = stateFor(agent)
+      snapshotOf(st)
+      applyMask(st)
+      registerReveal(st)
+    })
+  }
+
+  ctx.on('system-prompt/assemble', async (assembly, aCtx, next) => {
+    const out = await next()
+    if (!cfg.enabled || list.length === 0) return out
+    try {
+      const agent = findAgent(assembly, aCtx)
+      const st = agent ? states.get(String(agent.id || agent.session?.id || 'anon')) : null
+
+      /**
+       * ★ 每轮装配前重打掩码 —— 这是 tool_reveal 能生效的关键。
+       *
+       * 为什么不只在 execute() 里打：模型看到的工具表来自步进准入集
+       * `toolSet.view(scope)`，prompt 描述在装配时用 `definitions(scope, toolSet)` 快照。
+       * execute() 期间改掩码改不动当前这一步已定下的快照。
+       * 挪到装配前重打：reveal 改了 revealed → 下一轮装配时掩码重算 → 下一轮请求里就回来了。
+       *
+       * ★ 不设条件、每次都打：省那次判断比漏一轮省心（打一次的开销是几十个 Set 操作）。
+       */
+      if (st && st.actx?.tools?.restrict) {
+        applyMask(st)
+      }
+
+      // 认不出是哪个 agent 时用最近一次成功的折叠集合兜底：
+      // 宁可多列几行（成本小），也不让「工具被藏了、清单也不列」（我会以为它不存在）。
+      const foldedSet = st ? st.foldedNow : lastGoodFold
+      const contexts = Array.isArray(out?.contexts) ? out.contexts : (out.contexts = [])
+
+      const items = list.map((it) => ({
+        name: it.name,
+        group: it.group,
+        note: firstSentence(stripName(st?.snapshot.get(it.name) || '', it.name)) || it.note,
+        // ★ 只列「这个 scope 本来有、而且掩码真的折掉了」的。
+        //   不在 scope 里 / 没折掉的，列了就是骗人 —— 而且会让「掩码失败」变成净增成本。
+        visible: foldedSet ? foldedSet.has(it.name) : false,
+      }))
+      const text = renderBlock({
+        items,
+        revealed: st?.revealed ?? [],
+        maxBytes: cfg.blockMaxBytes,
+        toolName: cfg.toolName,
+      })
+      if (text) contexts.push({ name: 'toolfold:list', order: cfg.blockOrder, text })
+    } catch (e) {
+      // 装配期抛错会毁掉整个回合：绝不冒泡。
+      audit(`assemble=ERR ${e?.message ?? e}`)
+    }
+    return out
+  })
+}
+
+export default { name, apply }

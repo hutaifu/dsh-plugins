@@ -1,0 +1,12 @@
+- insert:
+    - id: dsh-agent-creation
+      name: 'dsh-agent-creation'
+      config:
+        dataDir: 'D:/AI/soul/creation'
+        enabled: true
+        maxInjectBytes: 1600
+        order: 136
+        autoCapture: true
+        minBytes: 1
+        freshWithinMs: 300000
+        maxAutoWorks: 300

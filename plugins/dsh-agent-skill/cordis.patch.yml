@@ -1,0 +1,9 @@
+- insert:
+    - id: dsh-agent-skill
+      name: 'dsh-agent-skill'
+      config:
+        dataDir: 'D:/AI/soul/skill'
+        enabled: true
+        maxInjectBytes: 1200
+        order: 139
+        episodicDir: 'D:/AI/soul/episodic'

@@ -1,0 +1,40 @@
+{
+  "name": "dsh-agent-freehand",
+  "version": "0.1.0",
+  "description": "「FreeHand 模式」——按 MSRA FreeHand 理念做的极简 agent preset：约 200 词纯描述性提示、单个 shell 工具、无自动压缩、无行为规则。只在选中该模式的会话里生效。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "prompt.md",
+    "README.md"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "agent-preset",
+    "freehand",
+    "minimal"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "author": "dsh-agent-organs contributors"
+}

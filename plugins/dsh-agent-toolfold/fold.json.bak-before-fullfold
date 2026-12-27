@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-11-23T07:02:00.000Z",
+  "source": "dsh-tool-trim/deny.json 的 27 条（512 个会话日志里 0 次调用）+ 1 条新增语义分组；清单值 15,847 B ≈ 4,661 token/轮",
+  "note": "note 只在拿不到运行时描述时兜底用；正常从 agent/created 时的 schemas() 快照取描述首句",
+  "fold": [
+    { "name": "vision_colors", "group": "视觉", "note": "取一张图的主色" },
+    { "name": "vision_long_screenshot_ocr", "group": "视觉", "note": "长截图逐字读" },
+    { "name": "vision_trace", "group": "视觉", "note": "在截图里追某个目标" },
+    { "name": "vision_extract_foreground", "group": "视觉", "note": "抠出前景物体" },
+
+    { "name": "mcp__nuphus-mcp__browser_snapshot", "group": "浏览器", "note": "页面元素快照（带 ref）" },
+    { "name": "mcp__nuphus-mcp__browser_exec", "group": "浏览器", "note": "在页面里跑一段 JS" },
+    { "name": "mcp__nuphus-mcp__browser_type", "group": "浏览器", "note": "往输入框里打字" },
+    { "name": "mcp__nuphus-mcp__browser_press", "group": "浏览器", "note": "在页面里按键" },
+    { "name": "mcp__nuphus-mcp__browser_scroll", "group": "浏览器", "note": "滚动页面" },
+    { "name": "mcp__nuphus-mcp__browser_back", "group": "浏览器", "note": "后退一页" },
+    { "name": "mcp__nuphus-mcp__browser_forward", "group": "浏览器", "note": "前进一页" },
+    { "name": "mcp__nuphus-mcp__browser_wait_for", "group": "浏览器", "note": "等某个元素出现" },
+    { "name": "mcp__nuphus-mcp__browser_cookies_get", "group": "浏览器", "note": "读站点 cookie" },
+    { "name": "mcp__nuphus-mcp__browser_cookies_set", "group": "浏览器", "note": "写站点 cookie" },
+    { "name": "mcp__nuphus-mcp__browser_import_cookies", "group": "浏览器", "note": "批量导入 cookie" },
+    { "name": "mcp__nuphus-mcp__browser_upload", "group": "浏览器", "note": "往页面传文件" },
+    { "name": "mcp__nuphus-mcp__browser_drag_files", "group": "浏览器", "note": "把文件拖进页面" },
+    { "name": "mcp__nuphus-mcp__browser_list_downloads", "group": "浏览器", "note": "列出已下载文件" },
+    { "name": "mcp__nuphus-mcp__browser_new_tab", "group": "浏览器", "note": "开新标签页" },
+    { "name": "mcp__nuphus-mcp__browser_switch_tab", "group": "浏览器", "note": "切换标签页" },
+
+    { "name": "mcp__nuphus-mcp__desktop_mouse_drag", "group": "桌面", "note": "拖拽窗口/图标" },
+    { "name": "mcp__nuphus-mcp__desktop_clipboard_write", "group": "桌面", "note": "写系统剪贴板" },
+    { "name": "mcp__nuphus-mcp__desktop_clipboard_clean", "group": "桌面", "note": "清空剪贴板" },
+    { "name": "mcp__nuphus-mcp__desktop_semantic_candidate", "group": "桌面", "note": "看某个 UIA 候选的细节" },
+
+    { "name": "team_task_get", "group": "协作", "note": "查协作任务的产出" },
+    { "name": "wait_agent", "group": "协作", "note": "等子代理跑完" },
+    { "name": "schedule_edit", "group": "定时", "note": "改一条已存在的定时任务" }
+  ]
+}

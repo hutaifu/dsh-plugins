@@ -1,0 +1,14 @@
+- insert:
+    - id: dsh-episodic
+      name: 'dsh-episodic'
+      config:
+        dataDir: 'D:/AI/soul/episodic'
+        enabled: true
+        maxInjectBytes: 1300
+        order: 147
+        maxEpisodesInject: 4
+        maxLessonInject: 2
+        autoCapture: true
+        minToolCalls: 1
+        maxIdleMs: 120000
+        maxAutoEpisodes: 400

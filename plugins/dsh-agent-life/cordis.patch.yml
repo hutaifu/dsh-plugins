@@ -1,0 +1,9 @@
+- insert:
+    - id: dsh-agent-life
+      name: 'dsh-agent-life'
+      config:
+        dataDir: 'D:/AI/soul/life'
+        enabled: true
+        autoNudge: true
+        maxInjectBytes: 1400
+        order: 138

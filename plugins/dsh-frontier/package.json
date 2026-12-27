@@ -1,0 +1,30 @@
+{
+  "name": "dsh-frontier",
+  "version": "0.1.0",
+  "description": "能力前沿自测：从 plan/episodic/会话/轨迹账本事后重建任务，按步数分桶算成功率，得出 autonomy-time 风格的 frontier50/80 与趋势，给自改进环装上缺失的度量。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node test.mjs"
+  },
+  "license": "MIT"
+}

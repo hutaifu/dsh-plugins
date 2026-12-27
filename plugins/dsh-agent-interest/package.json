@@ -1,0 +1,10 @@
+{
+  "name": "dsh-agent-interest",
+  "version": "0.1.0",
+  "description": "她的兴趣：记下冒出的兴趣与被喂的料，给主动回合供选题；兴趣门默认关，工具始终可用；只增不删。",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" }, "engines": { "dsh": ">=0.2.0-rc.1" } },
+  "license": "MIT"
+}

@@ -1,0 +1,822 @@
+{
+  "generatedAt": "2026-12-08T16:03:38.357Z",
+  "source": "全量折叠B方案 v3：已剔除 60 个不属于本 profile 的工具名",
+  "note": "note 只在拿不到运行时描述时兜底；正常从 agent/created 的 schemas() 快照取首句",
+  "fold": [
+    {
+      "name": "schedule_edit",
+      "group": "定时",
+      "note": "Update, pause, resume, or delete one scheduled t"
+    },
+    {
+      "name": "schedule_view",
+      "group": "定时",
+      "note": "View one scheduled task by id."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_back",
+      "group": "浏览器",
+      "note": "Navigate back in browser history."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_click",
+      "group": "浏览器",
+      "note": "Click element by CSS selector or @N ref. Auto-wa"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_close",
+      "group": "浏览器",
+      "note": "Close browser and free resources."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_cookies_get",
+      "group": "浏览器",
+      "note": "Get all cookies for the current page."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_cookies_set",
+      "group": "浏览器",
+      "note": "Set a cookie for the current domain."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_drag_files",
+      "group": "浏览器",
+      "note": "Drag local files/dirs onto a browser element (na"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_evaluate",
+      "group": "浏览器",
+      "note": "Execute arbitrary JavaScript in the current page"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_exec",
+      "group": "浏览器",
+      "note": "Run multi-step batch script in ONE CDP round tri"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_extract",
+      "group": "浏览器",
+      "note": "Get visible text of the CURRENT page (after navi"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_forward",
+      "group": "浏览器",
+      "note": "Navigate forward in browser history."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_import_cookies",
+      "group": "浏览器",
+      "note": "Import cookies from user's Chrome profile into c"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_list_downloads",
+      "group": "浏览器",
+      "note": "List files in the browser download directory."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_list_tabs",
+      "group": "浏览器",
+      "note": "List all open tabs with indices, URLs, and title"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_new_tab",
+      "group": "浏览器",
+      "note": "Open new browser tab"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_press",
+      "group": "浏览器",
+      "note": "Press physical key or chord on focused element ("
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_screenshot",
+      "group": "浏览器",
+      "note": "Screenshot the current browser page. With `path`"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_scroll",
+      "group": "浏览器",
+      "note": "Scroll page up/down/left/right by N pixels."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_snapshot",
+      "group": "浏览器",
+      "note": "Text snapshot of visible interactive elements vi"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_switch_tab",
+      "group": "浏览器",
+      "note": "Switch focus to tab by index."
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_type",
+      "group": "浏览器",
+      "note": "Type text into input by CSS selector or @N ref. "
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_upload",
+      "group": "浏览器",
+      "note": "Upload a file to <input type=file>. Use @N ref o"
+    },
+    {
+      "name": "mcp__nuphus-mcp__browser_wait_for",
+      "group": "浏览器",
+      "note": "Wait for CSS selector to reach a state (up to ti"
+    },
+    {
+      "name": "browser",
+      "group": "其他",
+      "note": "操作会话自己的侧边浏览器（右侧栏那个 🌐 面板里的真实页面）。action=open 没有就打"
+    },
+    {
+      "name": "exit_plan_mode",
+      "group": "其他",
+      "note": "Use only in plan mode. Present your plan for the"
+    },
+    {
+      "name": "job_list",
+      "group": "其他",
+      "note": "List your background jobs (running and finished)"
+    },
+    {
+      "name": "job_output",
+      "group": "其他",
+      "note": "Read a background job: output since the previous"
+    },
+    {
+      "name": "load_workspace_dependencies",
+      "group": "其他",
+      "note": "Get absolute paths to bundled Python and library"
+    },
+    {
+      "name": "plugin_manager",
+      "group": "其他",
+      "note": "List plugins or bundles in the current profile, "
+    },
+    {
+      "name": "send_message",
+      "group": "其他",
+      "note": "Send a message to an agent. A working agent rece"
+    },
+    {
+      "name": "showcase_render",
+      "group": "其他",
+      "note": "把 creation 里的一件作品渲染成自包含 HTML 卡片（离线可开）。work 填作品 i"
+    },
+    {
+      "name": "team_task_create",
+      "group": "其他",
+      "note": "Create one unowned pending task on the shared Te"
+    },
+    {
+      "name": "team_task_get",
+      "group": "其他",
+      "note": "Read the complete latest value of one shared tas"
+    },
+    {
+      "name": "team_task_list",
+      "group": "其他",
+      "note": "List shared tasks, including readiness, owner, r"
+    },
+    {
+      "name": "team_task_update",
+      "group": "其他",
+      "note": "Compare-and-set a shared task action using the l"
+    },
+    {
+      "name": "wait_agent",
+      "group": "其他",
+      "note": "Wait for input at your next step, including agen"
+    },
+    {
+      "name": "workflow",
+      "group": "其他",
+      "note": "Run a JavaScript workflow script that orchestrat"
+    },
+    {
+      "name": "workspace_focus",
+      "group": "其他",
+      "note": "只看这一轮：给各账本信号按「与本轮输入的相关度 + 新近度 + 来源权重」排序，返回最值得注意的"
+    },
+    {
+      "name": "workspace_status",
+      "group": "其他",
+      "note": "只读查看全局工作台：注册的各信号来源、每源最近条数、上次焦点。不写入、不排序、不改上下文。"
+    },
+    {
+      "name": "audit_dead",
+      "group": "认知账本",
+      "note": "找死重（只读）：一是超过 N 小时没再产出任何块的源（挂了不干活的那种），二是同一内容指纹连续多"
+    },
+    {
+      "name": "audit_show",
+      "group": "认知账本",
+      "note": "注入审计总表（只读）：近 N 天每个注入源的注入轮数、总字节、被用上轮次占比、浪费字节（从未被命"
+    },
+    {
+      "name": "audit_source",
+      "group": "认知账本",
+      "note": "查看某个注入源最近记录的块首句（head），眼验它到底往提示里塞了什么。（只读）"
+    },
+    {
+      "name": "audit_trend",
+      "group": "认知账本",
+      "note": "注入量与命中率的日趋势（只读）：每天注入多少字节、判过多少、命中多少，看瘦身是不是真的在起效。"
+    },
+    {
+      "name": "backup_list",
+      "group": "认知账本",
+      "note": "只读列出快照清单。不自动恢复、不覆盖任何现行文件。"
+    },
+    {
+      "name": "backup_now",
+      "group": "认知账本",
+      "note": "手动打一份人格数据快照（账本+抄本+profile 配置），自动擦空凭据、只留最近 N 份。"
+    },
+    {
+      "name": "calib_outcome",
+      "group": "认知账本",
+      "note": "事后核对一条判断的对错：claim_id 判断 id、verdict 判定（correct 对 "
+    },
+    {
+      "name": "calib_record",
+      "group": "认知账本",
+      "note": "记录一条自己下的判断及其把握：text 判断内容、confidence 把握 0~1（如 0.8"
+    },
+    {
+      "name": "calib_review",
+      "group": "认知账本",
+      "note": "查看最近的判断与核对记录（各最多 N 条），用于复盘自己判断的质量。"
+    },
+    {
+      "name": "calib_status",
+      "group": "认知账本",
+      "note": "只读查看置信度校准统计：总判断数、已核对、命中率、Brier 分、高估/低估偏差、分桶校准。不写"
+    },
+    {
+      "name": "consolidate_accept",
+      "group": "认知账本",
+      "note": "接受一条整合提案并落账：id 提案 id。self-model 类写进自画像账本，rule 类写"
+    },
+    {
+      "name": "consolidate_proposals",
+      "group": "认知账本",
+      "note": "列出待审的整合提案（反复确认的教训，接受后长成自画像/规则）。觉得有用就用 consolidat"
+    },
+    {
+      "name": "consolidate_scan",
+      "group": "认知账本",
+      "note": "跑一次经验整合扫描：读情节记忆、预测反馈、校准、星图体检四库，把反复确认的教训、高准确率的边、稳"
+    },
+    {
+      "name": "consolidate_status",
+      "group": "认知账本",
+      "note": "只读查看整合状态：已扫描次数、待审提案数、已落账数、各来源统计。不写入。"
+    },
+    {
+      "name": "curiosity_adopt",
+      "group": "认知账本",
+      "note": "把一个开放好奇交接成可跟踪的计划：gap_id 缺口 id。写进 dsh-plan 的计划账本并"
+    },
+    {
+      "name": "curiosity_gap",
+      "group": "认知账本",
+      "note": "手动记一个好奇/知识缺口：topic 主题、question 想搞清楚的问题、why 为什么好奇"
+    },
+    {
+      "name": "curiosity_pursue",
+      "group": "认知账本",
+      "note": "标记某个好奇正在追：gap_id 缺口 id、note 可选说明。表示「我知道了，正在查」，不会"
+    },
+    {
+      "name": "curiosity_scan",
+      "group": "认知账本",
+      "note": "只读扫描 predictfb 未核对预测、worldmodel 低置信边、consolidate"
+    },
+    {
+      "name": "curiosity_settle",
+      "group": "认知账本",
+      "note": "标记某个好奇已解决或作罢：gap_id 缺口 id、note 可选说明（结论或为什么放着）。解决"
+    },
+    {
+      "name": "curiosity_status",
+      "group": "认知账本",
+      "note": "只读查看好奇心状态：开放/在追/已解决各多少，最近几条。不写入。"
+    },
+    {
+      "name": "curiosity_top",
+      "group": "认知账本",
+      "note": "列出当前最值得看的开放好奇（按优先级和新近度排序，可带 query 过滤）：这是可以自己挑着做的"
+    },
+    {
+      "name": "delib_close",
+      "group": "认知账本",
+      "note": "关闭一个审议 case 并记下最终决定：case_id、decision 决定。关闭后不再计入进"
+    },
+    {
+      "name": "delib_open",
+      "group": "认知账本",
+      "note": "对一个关键判断开一个审议 case：question 问题。之后用 delib_voice 让多"
+    },
+    {
+      "name": "delib_status",
+      "group": "认知账本",
+      "note": "查看一个审议 case 的自洽度：case_id 可选，不带列出全部。显示各视角立场、多数立场、"
+    },
+    {
+      "name": "delib_voice",
+      "group": "认知账本",
+      "note": "给审议 case 记录一条独立视角的推理结论：case_id、perspective 视角（如\""
+    },
+    {
+      "name": "episodic_recall",
+      "group": "认知账本",
+      "note": "检索情节记忆：query 关键词（匹配情境/行动/教训/标签），返回最近的相似经历。做类似的事之"
+    },
+    {
+      "name": "episodic_record",
+      "group": "认知账本",
+      "note": "记一条带结果的情节经验：situation 遇到的情境、action 我做了什么、outcome"
+    },
+    {
+      "name": "episodic_review",
+      "group": "认知账本",
+      "note": "复盘情节记忆：列出最近 N 条情节的完整内容（情境/行动/结果/教训），用于回看自己做过的事和学"
+    },
+    {
+      "name": "episodic_status",
+      "group": "认知账本",
+      "note": "只读查看情节记忆统计：总条数、成功率、按结果分布、反复出现的教训。不写入。"
+    },
+    {
+      "name": "evolve_outcome",
+      "group": "认知账本",
+      "note": "结果驱动验证：把一次真实执行结果（help 帮助了/hurt 有害/neutral 无关）绑到某"
+    },
+    {
+      "name": "evolve_rule_add",
+      "group": "认知账本",
+      "note": "手动记一条自我迭代规则（经过你确认的规则才会进验证池）。"
+    },
+    {
+      "name": "frontier_export",
+      "group": "认知账本",
+      "note": "导出重建出的任务清单（jsonl 文本），供人工核对口径。limit 最多条数（默认 50，按结"
+    },
+    {
+      "name": "frontier_gap",
+      "group": "认知账本",
+      "note": "前沿测量的数据体检：每个外账本读到多少记录、几条能变成可分桶任务、缺哪个字段。哪个插件该改进记录"
+    },
+    {
+      "name": "frontier_report",
+      "group": "认知账本",
+      "note": "重算能力前沿：从 plan/episodic/会话/轨迹账本重建任务，按步数分桶算成功率，给出 "
+    },
+    {
+      "name": "frontier_trend",
+      "group": "认知账本",
+      "note": "看前沿趋势：最新快照对比约 windowDays 天前的快照，报 frontier50/80 的"
+    },
+    {
+      "name": "interest_add",
+      "group": "认知账本",
+      "note": "记下她自己冒出的一个兴趣（topic 短词，text 写为什么感兴趣）。"
+    },
+    {
+      "name": "interest_cool",
+      "group": "认知账本",
+      "note": "记下一个兴趣冷下去了（不删除，只降热度）。topic + text。"
+    },
+    {
+      "name": "interest_feed",
+      "group": "认知账本",
+      "note": "给一个兴趣喂料/被提起一次（会加热度）。topic + text。"
+    },
+    {
+      "name": "interest_topics",
+      "group": "认知账本",
+      "note": "只读：返回当前热的选题（带热度分）。主动回合想找话说时可以查，不查也能正常说话。"
+    },
+    {
+      "name": "life_plan",
+      "group": "认知账本",
+      "note": "自己定接下来做什么、做到几点。what 是要做的事，until 是结束时刻（如 2026-12-"
+    },
+    {
+      "name": "life_read",
+      "group": "认知账本",
+      "note": "只读核对她自己定的节奏与回顾。"
+    },
+    {
+      "name": "life_reject",
+      "group": "认知账本",
+      "note": "记下「这次不想被主动提醒」：之后 rejectedCooldownMin 分钟内不再递选题。不删"
+    },
+    {
+      "name": "life_review",
+      "group": "认知账本",
+      "note": "写下这一段/这一天的回顾（她自己写，插件不替她生成）。"
+    },
+    {
+      "name": "memory_map_export",
+      "group": "认知账本",
+      "note": "把当前星图存成一份自包含 HTML（内嵌 SVG + 事件表，离线可开），返回文件路径。可带 q"
+    },
+    {
+      "name": "memory_map_health",
+      "group": "认知账本",
+      "note": "只读体检：快忘了的 / 被推翻的 / 互相矛盾的，各报数和代表。不改任何账本。"
+    },
+    {
+      "name": "memory_map_view",
+      "group": "认知账本",
+      "note": "只读：看记忆星图上的节点。可带 query 搜索，语法 kind:/topic:/who:/be"
+    },
+    {
+      "name": "people_change",
+      "group": "认知账本",
+      "note": "为某人的事改口（推翻之前给他的判断）。target 填被推翻的判断事件 id，text 写新的说"
+    },
+    {
+      "name": "people_heard",
+      "group": "认知账本",
+      "note": "记下某人开口了（第一次见面从这里算）。who 是对方的名字或 id，text 是他说的原话。"
+    },
+    {
+      "name": "people_judge",
+      "group": "认知账本",
+      "note": "写下一句关于某人的判断。anchor 可引用本人在 events 里的 heard/quote "
+    },
+    {
+      "name": "people_mismatch",
+      "group": "认知账本",
+      "note": "记一句某人的话和之前对不上（只记证据，不替她裁决）。who + text。"
+    },
+    {
+      "name": "people_quote",
+      "group": "认知账本",
+      "note": "记着某人说过的一句原话（会进他的档案）。who + text。"
+    },
+    {
+      "name": "people_read",
+      "group": "认知账本",
+      "note": "只读核对她认识的人。带 who 只看一个人，不带列出全部。长篇全文在「她认识的人.md」抄本里。"
+    },
+    {
+      "name": "people_verify",
+      "group": "认知账本",
+      "note": "给一条关于某人的判断记事后验证：who 对方、target 那条判断的事件 id、verdict"
+    },
+    {
+      "name": "plan_abandon",
+      "group": "认知账本",
+      "note": "放弃一个计划（只改状态，不删记录）：plan_id 计划 id、reason 原因。"
+    },
+    {
+      "name": "plan_create",
+      "group": "认知账本",
+      "note": "建一个可跟踪的计划：goal 目标、steps 步骤数组、doneWhen 完成判据（怎样才算真"
+    },
+    {
+      "name": "plan_decide",
+      "group": "认知账本",
+      "note": "把中途拍下的板记进计划：plan_id、text 决定了什么、because 为什么（可选）、b"
+    },
+    {
+      "name": "plan_release",
+      "group": "认知账本",
+      "note": "解除一条决策的约束（不删记录）：plan_id、decision_id、note 为什么作废。"
+    },
+    {
+      "name": "plan_replan",
+      "group": "认知账本",
+      "note": "失败或卡住时重规划：plan_id 计划 id、reason 原因、new_steps 新步骤数"
+    },
+    {
+      "name": "plan_status",
+      "group": "认知账本",
+      "note": "查看计划状态：带 plan_id 看一个，不带列出全部（含已完成/已放弃）。只读。"
+    },
+    {
+      "name": "plan_step",
+      "group": "认知账本",
+      "note": "更新计划某一步的状态：plan_id 计划 id、index 步骤序号（从 0 起）、statu"
+    },
+    {
+      "name": "predict_fb_outcome",
+      "group": "认知账本",
+      "note": "核对一次预测的对错：pred_id 预测 id、verdict 判定（correct 对 / p"
+    },
+    {
+      "name": "predict_fb_record",
+      "group": "认知账本",
+      "note": "登记一次因果预测：query 预测的问题、edges_used 用到的因果边名数组、conclu"
+    },
+    {
+      "name": "predict_fb_review",
+      "group": "认知账本",
+      "note": "查看最近的预测与核对记录（各最多 N 条），用于复盘推理质量。"
+    },
+    {
+      "name": "predict_fb_status",
+      "group": "认知账本",
+      "note": "只读查看预测反馈统计：总预测数、已核对、整体命中率、每条因果边的预测准确率与校准偏差。不写入。"
+    },
+    {
+      "name": "reflex_ack",
+      "group": "认知账本",
+      "note": "刚按提醒做了、或本来就不该推它 —— 手动补一笔。cap 能力 id、did 是否真做了（默认 "
+    },
+    {
+      "name": "reflex_off",
+      "group": "认知账本",
+      "note": "关掉/恢复某个能力的提醒。cap 能力 id、off 布尔（true 关，false 开）、re"
+    },
+    {
+      "name": "reflex_scan",
+      "group": "认知账本",
+      "note": "立刻重扫一遍所有认知账本（不等节拍），返回每条的死活判定。"
+    },
+    {
+      "name": "reflex_status",
+      "group": "认知账本",
+      "note": "看能力接线总表：每个认知能力的账本有没有记录、最近多久没长、提醒过几次、提醒后真去做了的比率（服"
+    },
+    {
+      "name": "reflex_why",
+      "group": "认知账本",
+      "note": "某个能力为什么没长出来：账本路径、该调的工具、条数、以及它自己日志的最后几行（只读）。"
+    },
+    {
+      "name": "self_model_evidence",
+      "group": "认知账本",
+      "note": "给一条自画像补真实证据：entry_id 条目 id、verdict 判定（confirm 支持"
+    },
+    {
+      "name": "self_model_read",
+      "group": "认知账本",
+      "note": "只读查看能力自画像：带 kind 只看一类（strong/weak/avoid），不带列出全部。"
+    },
+    {
+      "name": "self_model_record",
+      "group": "认知账本",
+      "note": "记一条能力自画像：kind 类型（strong 擅长 / weak 不擅长 / avoid 该避"
+    },
+    {
+      "name": "self_model_review",
+      "group": "认知账本",
+      "note": "复盘能力自画像：列出各条目的证据强度，标出哪些有证据支撑、哪些被推翻、哪些还没证据。只读。"
+    },
+    {
+      "name": "skill_accept",
+      "group": "认知账本",
+      "note": "把一条技能候选提升为正式技能：id 候选 id，note 可选说明。提升后下次 skill_ru"
+    },
+    {
+      "name": "skill_candidates",
+      "group": "认知账本",
+      "note": "列出从成功轨迹自动蒸馏出、还没审的技能候选（分类/名字/步骤摘要）。觉得有用就用 skill_a"
+    },
+    {
+      "name": "skill_catalog",
+      "group": "认知账本",
+      "note": "列出她已经学会的操作（分类/名字/闹钟标记）。先查这个，再决定回放哪个。"
+    },
+    {
+      "name": "skill_fail",
+      "group": "认知账本",
+      "note": "报告一个操作走坏了：key 填分类/操作，why 写哪一步坏了。会返回最近 2 个旧版供回退，失"
+    },
+    {
+      "name": "skill_run",
+      "group": "认知账本",
+      "note": "回放一个学会的操作：key 填「分类/操作」，按返回的 steps 一步步做。可选 versio"
+    },
+    {
+      "name": "skill_save",
+      "group": "认知账本",
+      "note": "把一个走通的操作存成可回放的技能：cat 分类、name 操作名、steps 步骤数组、wher"
+    },
+    {
+      "name": "stance_claim",
+      "group": "认知账本",
+      "note": "长出一条立场。kind=never(绝不做)/like(认下的)；from 是已发生事件的 id"
+    },
+    {
+      "name": "stance_read",
+      "group": "认知账本",
+      "note": "只读核对她自己长出来的立场和最近的经历，不改账本。可带 id 只看一条。"
+    },
+    {
+      "name": "stance_record",
+      "group": "认知账本",
+      "note": "记一件她自己经历的事。kind=judge(判断)/refuse(拒绝)/scar(疤)/ref"
+    },
+    {
+      "name": "stance_void",
+      "group": "认知账本",
+      "note": "把一条判为误记的经历作废：id 是账本里的行号，why 写为什么不算她的话（例如匹配器把我引述的"
+    },
+    {
+      "name": "traj_close",
+      "group": "认知账本",
+      "note": "关闭被监控的任务并落诊断：verdict（success/failure/partial/aba"
+    },
+    {
+      "name": "traj_explain",
+      "group": "认知账本",
+      "note": "看某个任务的过程诊断：工具分布、错误/恢复计数、空转指纹、候选决定性步（前 limit 条，是启"
+    },
+    {
+      "name": "traj_now",
+      "group": "认知账本",
+      "note": "在办任务的实时体检：步数、工具种数、空转告警、无进展告警、漂移读数（启发式）。不写入。"
+    },
+    {
+      "name": "traj_open",
+      "group": "认知账本",
+      "note": "开启一个被监控的长任务：goal 一句话说清目标（会用于漂移对比），note 可选。开启后每次工"
+    },
+    {
+      "name": "traj_stats",
+      "group": "认知账本",
+      "note": "跨任务趋势：任务数、平均步数、失败率、空转率、近期是否需要更多人工介入（代理指标）。days 默"
+    },
+    {
+      "name": "work_done",
+      "group": "认知账本",
+      "note": "把一件作品标成完成：work 填 id，text 写收尾的话。"
+    },
+    {
+      "name": "work_drop",
+      "group": "认知账本",
+      "note": "把一件作品放下（东西还在，不删）：work 填 id，text 写为什么放下。"
+    },
+    {
+      "name": "work_new",
+      "group": "认知账本",
+      "note": "开一件新作品：曲子/短篇/画/影像/别的。名字由她自己起。"
+    },
+    {
+      "name": "work_read",
+      "group": "认知账本",
+      "note": "只读核对她留下的作品。带 work 只看一件。全文在「她的东西.md」抄本里。"
+    },
+    {
+      "name": "work_version",
+      "group": "认知账本",
+      "note": "给一件作品出下一版：work 填作品 id，text 写这版做了什么。"
+    },
+    {
+      "name": "world_add",
+      "group": "认知账本",
+      "note": "向因果世界模型加入一个节点（实体/概念/事件）。name 节点名，kind 类型（entity/"
+    },
+    {
+      "name": "world_counterfactual",
+      "group": "认知账本",
+      "note": "做反事实推理：假设某个节点改变/被撤销，找出会受影响的上游（谁导致它）和下游（它导致什么）。qu"
+    },
+    {
+      "name": "world_evidence",
+      "group": "认知账本",
+      "note": "只读查看因果边的预测反馈：哪些边被现实核对过、置信度被调整了多少。反馈由 predict_fb_"
+    },
+    {
+      "name": "world_explain",
+      "group": "认知账本",
+      "note": "归因解释：某个结果是怎么被原因链推出来的，回放指向它的因果路径。query 匹配结果节点关键词。"
+    },
+    {
+      "name": "world_impact",
+      "group": "认知账本",
+      "note": "影响评估：改一个节点，聚合波及规模并给出影响面等级（小/中/大）。query 匹配节点关键词。"
+    },
+    {
+      "name": "world_link",
+      "group": "认知账本",
+      "note": "在因果世界模型里连一条有向边：from 起点、to 终点、type 关系（causes/enab"
+    },
+    {
+      "name": "world_predict",
+      "group": "认知账本",
+      "note": "从某个前提做因果预测：沿因果边外推「会发生什么」。query 匹配节点的关键词，返回有限深度的因"
+    },
+    {
+      "name": "world_read",
+      "group": "认知账本",
+      "note": "只读查看因果世界模型：列出节点与因果边（可带关键词过滤）。全量数据在节点/边账本里。"
+    },
+    {
+      "name": "vision_bootstrap",
+      "group": "视觉",
+      "note": "Required FIRST visual call when the Vision Route"
+    },
+    {
+      "name": "vision_colors",
+      "group": "视觉",
+      "note": "Extract the dominant colors of an image (sharp-b"
+    },
+    {
+      "name": "vision_detect",
+      "group": "视觉",
+      "note": "Find every element of a kind in an image (button"
+    },
+    {
+      "name": "vision_extract_foreground",
+      "group": "视觉",
+      "note": "Remove a solid-ish background (border flood fill"
+    },
+    {
+      "name": "vision_long_screenshot_ocr",
+      "group": "视觉",
+      "note": "Transcribe a LONG screenshot (chat logs, long do"
+    },
+    {
+      "name": "vision_materialize",
+      "group": "视觉",
+      "note": "Copy an uploaded image attachment (sha256:...) o"
+    },
+    {
+      "name": "vision_ocr",
+      "group": "视觉",
+      "note": "Transcribe TEXT from an image. ENGINE POLICY: ex"
+    },
+    {
+      "name": "vision_pixel_diff",
+      "group": "视觉",
+      "note": "Compare two images pixel by pixel (sharp-based, "
+    },
+    {
+      "name": "vision_trace",
+      "group": "视觉",
+      "note": "Vectorize an image (icon/logo) into an SVG via a"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_clipboard_clean",
+      "group": "桌面",
+      "note": "Clear the clipboard. Call after pasting sensitiv"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_clipboard_write",
+      "group": "桌面",
+      "note": "Write long text (>500 chars) to clipboard for pa"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_input",
+      "group": "桌面",
+      "note": "Type text into a window (UTF-8), optionally with"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_mouse_drag",
+      "group": "桌面",
+      "note": "Drag the mouse from start to end (e.g. CAPTCHA s"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_screen_size",
+      "group": "桌面",
+      "note": "Get the current screen resolution (width x heigh"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_semantic_action",
+      "group": "桌面",
+      "note": "Execute a stable UIA/Accessibility semantic acti"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_semantic_candidate",
+      "group": "桌面",
+      "note": "Read-only lookup of one candidate's details and "
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_semantic_execute",
+      "group": "桌面",
+      "note": "Execute one candidate_id from the most recent de"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_verify_state",
+      "group": "桌面",
+      "note": "Read-only verification of a window/element postc"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_vision",
+      "group": "桌面",
+      "note": "Understand a screenshot with a vision model (BYO"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_window_info",
+      "group": "桌面",
+      "note": "Query detailed window info (title/visibility/sta"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_window_move",
+      "group": "桌面",
+      "note": "Move a window to screen coordinates (x,y) by hwn"
+    },
+    {
+      "name": "mcp__nuphus-mcp__desktop_window_resize",
+      "group": "桌面",
+      "note": "Resize a window to (width,height) by hwnd."
+    }
+  ]
+}

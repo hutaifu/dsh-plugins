@@ -1,0 +1,9 @@
+- insert:
+    - id: dsh-agent-interest
+      name: 'dsh-agent-interest'
+      config:
+        dataDir: 'D:/AI/soul/interest'
+        toolsEnabled: true
+        injectEnabled: false
+        maxInjectBytes: 1200
+        order: 137

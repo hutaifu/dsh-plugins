@@ -1,0 +1,10 @@
+{
+  "name": "dsh-agent-creation",
+  "version": "0.3.4",
+  "description": "她留下来的东西：曲子/短篇/画/影像，有名字、能出第二版、能没弄完、能放下；只增不删，状态由事件推出。",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" }, "engines": { "dsh": ">=0.2.0-rc.1" } },
+  "license": "MIT"
+}

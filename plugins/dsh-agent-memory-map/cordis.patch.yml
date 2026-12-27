@@ -1,0 +1,7 @@
+- insert:
+    - id: dsh-agent-memory-map
+      name: 'dsh-agent-memory-map'
+      config:
+        dataDir: 'D:/AI/soul/memory-map'
+        staleDays: 30
+        maxNodes: 240

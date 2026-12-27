@@ -1,0 +1,95 @@
+>> All auxiliary models ready.
+>> GPT weights restored from: D:\dsh-workspace\_voice\index-tts2\gpt.pth
+>> semantic_codec weights restored from: D:\dsh-workspace\_voice\index-tts2\hf_cache\semantic_codec_model.safetensors
+cfm loaded
+length_regulator loaded
+gpt_layer loaded
+>> s2mel weights restored from: D:\dsh-workspace\_voice\index-tts2\s2mel.pth
+>> campplus_model weights restored from: D:\dsh-workspace\_voice\index-tts2\hf_cache\campplus_cn_common.bin
+Loading config.json from local directory
+Loading weights from local directory
+Removing weight norm...
+>> bigvgan weights restored from: D:\dsh-workspace\_voice\index-tts2\hf_cache\bigvgan
+>> TextNormalizer loaded
+>> bpe model loaded from: D:\dsh-workspace\_voice\index-tts2\bpe.model
+>> starting inference...
+Use the specified emotion vector
+torch.Size([1, 15360])
+>> gpt_gen_time: 1.28 seconds
+>> gpt_forward_time: 0.02 seconds
+>> s2mel_time: 0.61 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 4.34 seconds
+>> Generated audio length: 0.70 seconds
+>> RTF: 6.2279
+>> remove old wav file: C:\Users\NINGMEI\AppData\Local\Temp\feiyu_warm_yt5taj_g.wav
+>> wav file saved to: C:\Users\NINGMEI\AppData\Local\Temp\feiyu_warm_yt5taj_g.wav
+>> starting inference...
+Use the specified emotion vector
+torch.Size([1, 46080])
+>> gpt_gen_time: 3.20 seconds
+>> gpt_forward_time: 0.02 seconds
+>> s2mel_time: 1.57 seconds
+>> bigvgan_time: 0.13 seconds
+>> Total inference time: 5.82 seconds
+>> Generated audio length: 2.09 seconds
+>> RTF: 2.7857
+>> remove old wav file: C:\Users\NINGMEI\AppData\Local\Temp\feiyu_pq0q1fl8.wav
+>> wav file saved to: C:\Users\NINGMEI\AppData\Local\Temp\feiyu_pq0q1fl8.wav
+>> starting inference...
+Use the specified emotion vector
+torch.Size([1, 81664])
+>> gpt_gen_time: 5.17 seconds
+>> gpt_forward_time: 0.01 seconds
+>> s2mel_time: 41.36 seconds
+>> bigvgan_time: 4.75 seconds
+>> Total inference time: 56.98 seconds
+>> Generated audio length: 3.70 seconds
+>> RTF: 15.3858
+>> remove old wav file: C:\Users\NINGMEI\AppData\Local\Temp\feiyu_anmzmdai.wav
+>> wav file saved to: C:\Users\NINGMEI\AppData\Local\Temp\feiyu_anmzmdai.wav
+>> starting inference...
+Use the specified emotion vector
+torch.Size([1, 26624])
+>> gpt_gen_time: 1.22 seconds
+>> gpt_forward_time: 0.01 seconds
+>> s2mel_time: 2.72 seconds
+>> bigvgan_time: 0.26 seconds
+>> Total inference time: 4.62 seconds
+>> Generated audio length: 1.21 seconds
+>> RTF: 3.8295
+>> remove old wav file: C:\Users\NINGMEI\AppData\Local\Temp\feiyu_lz4okp7r.wav
+>> wav file saved to: C:\Users\NINGMEI\AppData\Local\Temp\feiyu_lz4okp7r.wav
+>> starting inference...
+Use the specified emotion vector
+torch.Size([1, 108288])
+>> gpt_gen_time: 5.89 seconds
+>> gpt_forward_time: 0.02 seconds
+>> s2mel_time: 13.74 seconds
+>> bigvgan_time: 3.34 seconds
+>> Total inference time: 23.67 seconds
+>> Generated audio length: 4.91 seconds
+>> RTF: 4.8199
+>> starting inference...
+Use the specified emotion vector
+torch.Size([1, 126208])
+Use the specified emotion vector
+torch.Size([1, 53504])
+>> gpt_gen_time: 17.78 seconds
+>> gpt_forward_time: 0.52 seconds
+>> s2mel_time: 85.21 seconds
+>> bigvgan_time: 7.68 seconds
+>> Total inference time: 118.86 seconds
+>> Generated audio length: 8.35 seconds
+>> RTF: 14.2339
+>> starting inference...
+  >> Warning: input text contains 7 unknown tokens (id=2):
+     Tokens which can't be encoded:  >> starting inference...
+  >> Warning: input text contains 7 unknown tokens (id=2):
+     Tokens which can't be encoded:  ['\\', '\\', '_', '/', '_', '=', '/']
+     Consider updating the BPE model or modifying the text to avoid unknown tokens.
+Use the specified emotion vector
+torch.Size([1, 340224])
+Use the specified emotion vector
+torch.Size([1, 239872])
+Use the specified emotion vector

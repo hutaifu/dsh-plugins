@@ -1,0 +1,8 @@
+- insert:
+    - id: dsh-agent-people
+      name: 'dsh-agent-people'
+      config:
+        dataDir: 'D:/AI/soul/people'
+        enabled: true
+        maxInjectBytes: 1800
+        order: 135

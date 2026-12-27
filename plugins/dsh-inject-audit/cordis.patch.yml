@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-inject-audit
+      name: 'dsh-inject-audit'
+      config:
+        dataDir: 'D:/AI/soul/injectaudit'
+        enabled: true
+        injectEnabled: false
+        maxInjectBytes: 500
+        order: 152
+        maxRows: 20000
+        minDistinctHits: 2

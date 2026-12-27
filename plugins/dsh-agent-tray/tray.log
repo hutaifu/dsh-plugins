@@ -1,0 +1,53 @@
+2026-11-23T07:28:38.990Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T07:29:19.357Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T07:29:19.358Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T07:29:56.814Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T07:29:56.815Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T07:33:08.862Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T07:33:08.863Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T07:33:08.911Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T07:33:08.912Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T07:35:16.821Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T07:35:16.822Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T07:42:14.240Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T07:53:13.209Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T08:41:26.550Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T08:42:05.894Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T08:42:55.591Z stream=OK_NO_TRAY msgs=185
+2026-11-23T08:54:33.700Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T08:54:58.603Z stream=OK_NO_TRAY msgs=190
+2026-11-23T09:00:00.327Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:00:29.646Z stream=OK_NO_TRAY msgs=204
+2026-11-23T09:06:51.091Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:07:18.179Z stream=OK_NO_TRAY msgs=207
+2026-11-23T09:10:02.386Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:10:55.938Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:11:18.637Z stream=OK_NO_TRAY msgs=211
+2026-11-23T09:17:17.969Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:17:41.916Z stream=OK_NO_TRAY msgs=259
+2026-11-23T09:18:57.320Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:18:57.321Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T09:18:57.321Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:18:57.321Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T09:18:57.375Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:18:57.376Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T09:18:57.377Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:18:57.377Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T09:19:16.043Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:19:16.044Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T09:19:16.045Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:19:16.045Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T09:19:16.101Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:19:16.102Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T09:19:16.102Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:19:16.102Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T09:23:47.729Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:24:49.604Z stream=OK_NO_TRAY msgs=315
+2026-11-23T09:29:41.924Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:30:16.007Z stream=OK_NO_TRAY msgs=329
+2026-11-23T09:33:21.013Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:33:21.014Z move=ABORT tray marker broken（整轮原样返回）
+2026-11-23T09:33:21.014Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:33:21.015Z move=OK bodies=1 at=1 msgs=2→3
+2026-11-23T09:53:09.566Z boot moveNames=vcp:now|vcp:recall|toolfold:list depth=1 enabled=true
+2026-11-23T09:53:26.402Z stream=OK_NO_TRAY msgs=409

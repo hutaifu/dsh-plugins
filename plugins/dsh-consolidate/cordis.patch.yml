@@ -1,0 +1,20 @@
+- insert:
+    - id: dsh-consolidate
+      name: 'dsh-consolidate'
+      config:
+        dataDir: 'D:/AI/soul/consolidate'
+        enabled: true
+        maxInjectBytes: 1100
+        order: 148
+        episodicDir: 'D:/AI/soul/episodic'
+        predictfbDir: 'D:/AI/soul/predictfb'
+        calibrationDir: 'D:/AI/soul/calibration'
+        memoryMapSources:
+          stance: 'D:/AI/soul/stance/events.jsonl'
+          people: 'D:/AI/soul/people/events.jsonl'
+          creation: 'D:/AI/soul/creation/events.jsonl'
+          interest: 'D:/AI/soul/interest/events.jsonl'
+        staleDays: 30
+        recurringThreshold: 2
+        accurateEdgeThreshold: 0.8
+        maxProposals: 8

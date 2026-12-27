@@ -1,0 +1,2 @@
+2026-12-08T16:02:27.587Z mask=OK agent=A1 deny=128 visible=6
+2026-12-08T16:02:27.589Z reveal=FAIL input=browser_type why=清单里没有 "browser_type"

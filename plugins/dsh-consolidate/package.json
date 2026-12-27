@@ -1,0 +1,29 @@
+{
+  "name": "dsh-consolidate",
+  "version": "0.2.0",
+  "description": "经验整合器 v0.2：扫描情节记忆、预测反馈、校准等经验库，把反复确认的教训提升为自画像/规则候选；并按情节结果的成功率做 ACCEPT/AVOID/GENERALIZE 三分类蒸馏，让原始经验自动长成带方向的持久知识。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

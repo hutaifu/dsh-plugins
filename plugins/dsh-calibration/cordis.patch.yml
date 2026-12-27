@@ -1,0 +1,15 @@
+- insert:
+    - id: dsh-calibration
+      name: 'dsh-calibration'
+      config:
+        dataDir: 'D:/AI/soul/calibration'
+        enabled: true
+        maxInjectBytes: 1200
+        order: 142
+        minSamples: 3
+        maxClaimsInject: 5
+        autoClaim: true
+        autoClaimConfidence: 0.9
+        autoRefute: true
+        autoRefuteWindowMin: 10
+        autoCaptureWindowMin: 30

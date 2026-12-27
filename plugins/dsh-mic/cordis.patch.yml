@@ -1,0 +1,8 @@
+- insert:
+    - id: dsh-mic
+      name: dsh-mic
+      config:
+        autoStart: false
+        device: null
+        engine: http
+        url: 'http://127.0.0.1:8109'

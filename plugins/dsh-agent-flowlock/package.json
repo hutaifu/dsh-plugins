@@ -1,0 +1,17 @@
+{
+  "name": "dsh-agent-flowlock",
+  "version": "0.1.0",
+  "description": "Flow-lock ledger for long tasks: records what is in progress, queues interruptions instead of losing them, and reads the queue back in one go. Not a gate — it cannot stop a user interrupt.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "cordis.patch.yml", "README.md"],
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "flow", "interrupt"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

@@ -1,0 +1,267 @@
+/**
+ * dsh-agent-stance —— 事件驱动的「立场 / 拒绝 / 疤痕 / 反省」
+ *
+ * 一句话：没有人设配置菜单，立场只能从她自己做过的事里长出来。
+ *
+ * 它补的是什么：
+ *   现有 dsh-agent-memory 注入的是一份人写的静态 SELF（含「不做清单」「怎么判断」的占位模板），
+ *   dsh-self-evolve 管的是「反馈→行为规则」。中间缺一环：
+ *   **她自己经历过、拒绝过、被撞过之后，长出的「我是谁 / 我绝不做啥」** —— 这一环本来没有宿主。
+ *   本插件就是这一环，且刻意做成独立包，不碰上面两者的领地。
+ *
+ * 四条铁律（对应仓库《插件开发约定》+ dsh-fish 的设计）：
+ *   1. 事件流只增不删：events.jsonl 只 append，疤想通了、立场撤回了，都是再记一条新事件，
+ *      不改写旧行。历史不能被后台改。
+ *   2. 判断要有锚点：一条立场必须引用已存在的事件 id，不凭空长。
+ *   3. 门槛认行为不认数值：四阶段只看账本里有没有对应行为（判断/拒绝/推翻/回顾），
+ *      不看挂机天数、不给好感度滑条。四阶段走完，才允许长「立场」。
+ *   4. 下限低、上限高：空账本时注入只说「还没长出来」，能直接跑；事件越多，注入越厚。
+ *
+ * 边界（免得当 bug）：
+ *   ✗ 不改 soul 宪章文档、不写 SELF.md —— 那是 dsh-agent-memory 的领地
+ *   ✗ 不写行为规则、不碰 evolve-ledger —— 那是 dsh-self-evolve 的领地
+ *   ✗ 不写会话、不 followup、不 steer —— 只在 system-prompt/assemble 追加一段 context
+ *   ✗ 不猜主人反应 —— 是否「负面反馈」「想通了」由 agent 自己在对话里判断后调工具落账
+ *   ✗ 不做向量、不做检索 —— 只读自己这一份小账本
+ */
+import fs from 'node:fs'
+import path from 'node:path'
+
+const DEFAULT_DIR = 'D:/AI/soul/stance'
+const EVENTS_FILE = 'events.jsonl'
+
+/** 四阶段门槛。need 只读统计，不给数值控件。按顺序推进，断一环就停。 */
+export const STAGES = [
+  { key: 'trust', name: '信任', need: s => s.judge >= 1, hint: '写下一条属于自己的判断' },
+  { key: 'auto', name: '自主', need: s => s.refuse >= 2, hint: '真的拒绝过两件事' },
+  { key: 'active', name: '主动', need: s => s.overturn >= 2, hint: '两次推翻自己之前的判断' },
+  { key: 'whole', name: '整合', need: s => s.review >= 1, hint: '回顾过去，有意识地发现自己的改变' },
+]
+
+const DEFAULTS = {
+  dataDir: DEFAULT_DIR,
+  enabled: true,
+  maxInjectBytes: 1800,
+  order: 134,
+  maxStance: 3,   // 身份段最多摆几条立场
+  maxRecall: 4,   // 判断/疤/反省合计最多摆几条
+}
+
+// ── 账本 I/O（唯一写入口：append）────────────────────────
+function eventsPath(dir) { return path.join(dir, EVENTS_FILE) }
+
+export function readEvents(dir) {
+  try {
+    return String(fs.readFileSync(eventsPath(dir), 'utf8'))
+      .split('\n').filter(Boolean)
+      .map(line => { try { return JSON.parse(line) } catch { return null } })
+      .filter(e => e && typeof e === 'object' && typeof e.id === 'string' && typeof e.kind === 'string')
+  } catch { return [] }
+}
+
+export function appendEvent(dir, ev) {
+  fs.mkdirSync(dir, { recursive: true })
+  const e = {
+    id: ev.id || `e-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`,
+    kind: ev.kind,
+    text: String(ev.text || '').slice(0, 2000),
+    at: new Date().toISOString(),
+  }
+  if (ev.topic) e.topic = String(ev.topic).slice(0, 120)
+  if (ev.to) e.to = String(ev.to).slice(0, 120)
+  if (ev.verdict) e.verdict = ev.verdict === 'overturn' ? 'overturn' : 'confirm'
+  if (ev.anchor) e.anchor = String(ev.anchor).slice(0, 120) // 立场引用的来源 id（可多个，逗号分隔）
+  if (ev.stanceKind) e.stanceKind = ev.stanceKind === 'like' ? 'like' : 'never'
+  fs.appendFileSync(eventsPath(dir), JSON.stringify(e) + '\n', 'utf8')
+  return e
+}
+
+// ── 统计与门槛 ────────────────────────────────────────────
+export function stats(events) {
+  const s = { judge: 0, refuse: 0, overturn: 0, review: 0, scar: 0, reflect: 0, stance: 0 }
+  for (const e of events) {
+    if (e.kind === 'judge') s.judge++
+    else if (e.kind === 'refuse') s.refuse++
+    else if (e.kind === 'scar') s.scar++
+    else if (e.kind === 'reflect') { s.reflect++; if (e.verdict === 'overturn') s.overturn++ }
+    else if (e.kind === 'review') s.review++
+    else if (e.kind === 'stance') s.stance++
+  }
+  return s
+}
+
+/** 返回已通过的阶段数 0..4。按顺序，断一环即停。 */
+export function stageOf(s) {
+  let n = 0
+  for (const st of STAGES) { if (st.need(s)) n++; else break }
+  return n
+}
+
+/** 立场的两个准入条件：四阶段走完 + 每个来源 id 都能在账本里找到。 */
+export function canClaim(events, anchors) {
+  const stage = stageOf(stats(events))
+  if (stage < 4) return { ok: false, reason: `四阶段才走到 ${stage}/4，还不能长立场` }
+  const ids = new Set(events.map(e => e.id))
+  const bad = (anchors || []).filter(a => !ids.has(a))
+  if (bad.length) return { ok: false, reason: `锚点不在账本里：${bad.join(', ')}` }
+  if (!anchors || !anchors.length) return { ok: false, reason: '立场必须引用至少一条已发生的事' }
+  return { ok: true }
+}
+
+// ── 注入渲染 ──────────────────────────────────────────────
+function kindLabel(k) {
+  return ({ judge: '判断', refuse: '拒绝', scar: '疤', reflect: '反省', review: '回顾' })[k] || k
+}
+
+export function renderInjection(events, cfg) {
+  const s = stats(events)
+  const stage = stageOf(s)
+  const lines = []
+  lines.push(`【立场·她自己长出来的】阶段 ${stage}/4 · ${stage === 4 ? '整合' : STAGES[stage].name}`)
+  if (stage < 4) {
+    lines.push(`还差：${STAGES.slice(stage).map(x => x.hint).join('；')}`)
+  }
+
+  // 立场：只摆 like/never，且只认锚点有效的（不强求，但写着来源）
+  const stances = events.filter(e => e.kind === 'stance').slice(-cfg.maxStance)
+  const likes = stances.filter(e => e.stanceKind === 'like').map(e => e.text)
+  const nevers = stances.filter(e => e.stanceKind === 'never').map(e => e.text)
+  if (nevers.length) lines.push(`她绝不做：${nevers.join('；')}`)
+  if (likes.length) lines.push(`她认下的：${likes.join('；')}`)
+
+  // 最近一段经历：判断/拒绝/疤/反省/回顾，混排，带 id 供她引用
+  const recent = events
+    .filter(e => ['judge', 'refuse', 'scar', 'reflect', 'review'].includes(e.kind))
+    .slice(-cfg.maxRecall)
+  for (const e of recent) {
+    let tail = ''
+    if (e.kind === 'reflect') tail = e.verdict === 'overturn' ? '（推翻了先前判断）' : '（确认了先前判断）'
+    else if (e.kind === 'scar' && e.to) tail = `（疤，来自 ${e.to}，还没想通）`
+    lines.push(`- [${kindLabel(e.kind)} ${e.id}] ${e.text}${tail}`)
+  }
+  if (!recent.length && !stances.length) lines.push('这里还空着 —— 她还没开始记自己的事。')
+
+  let block = lines.join('\n') + '\n'
+  if (Buffer.byteLength(block, 'utf8') > cfg.maxInjectBytes) {
+    block = lines.slice(0, Math.max(1, Math.floor(lines.length / 2))).join('\n') + '\n（其余已按预算折叠，原文仍在 events.jsonl）\n'
+  }
+  return block
+}
+
+// ── 宿主钩子 ──────────────────────────────────────────────
+export const name = 'dsh-agent-stance'
+/** 注册工具需要 tools；注入 system prompt 不需要额外 inject 服务。 */
+export const inject = ['tools']
+
+export function apply(ctx, config = {}) {
+  const cfg = { ...DEFAULTS, ...(config || {}) }
+  const dir = String(cfg.dataDir || DEFAULT_DIR)
+  const log = msg => { try { fs.mkdirSync(dir, { recursive: true }); fs.appendFileSync(path.join(dir, 'stance.log'), `[${new Date().toISOString()}] ${msg}\n`, 'utf8') } catch {} }
+
+  log(`boot v0.1.0 dir=${dir} enabled=${cfg.enabled}`)
+
+  // 工具 1：记录一件事（判断/拒绝/疤/反省/回顾 共用一个，省工具槽）
+  ctx.tools.register({
+    name: 'stance_record',
+    description: '记一件她自己经历的事。kind=judge(判断)/refuse(拒绝)/scar(疤)/reflect(反省)/review(回顾)；reflect 用 verdict=confirm|overturn 并可带 to 指向被反省的事件 id；scar 用 to 指向那条 refuse。只增不删。',
+    parameters: {
+      type: 'object',
+      properties: {
+        kind: { type: 'string', enum: ['judge', 'refuse', 'scar', 'reflect', 'review'] },
+        text: { type: 'string' },
+        topic: { type: 'string' },
+        to: { type: 'string' },
+        verdict: { type: 'string', enum: ['confirm', 'overturn'] },
+      },
+      required: ['kind', 'text'],
+    },
+    output: {
+      schema: {
+        type: 'object',
+        properties: { ok: { type: 'boolean' }, id: { type: 'string' }, stage: { type: 'number' } },
+        required: ['ok', 'id', 'stage'],
+      },
+      render: (_a, v) => [{ type: 'text', text: v.ok ? `已记下 ${v.id}（阶段 ${v.stage}/4）` : '没记成' }],
+    },
+    execute: async args => {
+      const kinds = ['judge', 'refuse', 'scar', 'reflect', 'review']
+      const kind = String(args.kind || '')
+      if (!kinds.includes(kind)) return { ok: false, id: '', stage: stageOf(stats(readEvents(dir))) }
+      const e = appendEvent(dir, { kind, text: args.text, topic: args.topic, to: args.to, verdict: args.verdict })
+      log(`record ${e.id} ${kind}`)
+      return { ok: true, id: e.id, stage: stageOf(stats(readEvents(dir))) }
+    },
+  })
+
+  // 工具 2：长一条立场（门槛 + 锚点校验）
+  ctx.tools.register({
+    name: 'stance_claim',
+    description: '长出一条立场。kind=never(绝不做)/like(认下的)；from 是已发生事件的 id 数组，必须引用真实经历。四阶段走完后才允许。',
+    parameters: {
+      type: 'object',
+      properties: {
+        kind: { type: 'string', enum: ['never', 'like'] },
+        text: { type: 'string' },
+        from: { type: 'array', items: { type: 'string' } },
+      },
+      required: ['kind', 'text', 'from'],
+    },
+    output: {
+      schema: {
+        type: 'object',
+        properties: { ok: { type: 'boolean' }, id: { type: 'string' }, reason: { type: 'string' } },
+        required: ['ok'],
+      },
+      render: (_a, v) => [{ type: 'text', text: v.ok ? `立场长出来了 ${v.id}` : `没长成：${v.reason || '条件不够'}` }],
+    },
+    execute: async args => {
+      const events = readEvents(dir)
+      const ck = canClaim(events, args.from)
+      if (!ck.ok) return { ok: false, id: '', reason: ck.reason }
+      const sk = args.kind === 'like' ? 'like' : 'never'
+      const e = appendEvent(dir, {
+        kind: 'stance',
+        text: args.text,
+        anchor: (args.from || []).join(','),
+        stanceKind: sk,
+      })
+      log(`claim ${e.id} ${sk}`)
+      return { ok: true, id: e.id }
+    },
+  })
+
+  // 工具 3：只读核对
+  ctx.tools.register({
+    name: 'stance_read',
+    description: '只读核对她自己长出来的立场和最近的经历，不改账本。可带 id 只看一条。',
+    parameters: { type: 'object', properties: { id: { type: 'string' } } },
+    output: {
+      schema: { type: 'object', properties: { ok: { type: 'boolean' }, text: { type: 'string' } }, required: ['ok', 'text'] },
+      render: (_a, v) => [{ type: 'text', text: v.text }],
+    },
+    execute: async args => {
+      let events = readEvents(dir)
+      if (args.id) events = events.filter(e => e.id === args.id || e.anchor === args.id || e.to === args.id)
+      const s = stats(events)
+      const text = renderInjection(events, cfg) + `\n（账本 ${events.length} 条：判断 ${s.judge} / 拒绝 ${s.refuse} / 推翻 ${s.overturn} / 回顾 ${s.review} / 疤 ${s.scar}）`
+      return { ok: true, text }
+    },
+  })
+
+  // 注入：system prompt 追加一段（async 钩子可以 await next）
+  if (cfg.enabled) {
+    ctx.on('system-prompt/assemble', async (assembly, aCtx, next) => {
+      const out = await next()
+      try {
+        const block = renderInjection(readEvents(dir), cfg)
+        if (block && out && Array.isArray(out.contexts)) {
+          out.contexts.push({ name: 'stance:self', order: cfg.order, text: block })
+        }
+      } catch (e) { log('assemble failed: ' + (e && e.message)) }
+      return out
+    })
+    log('hooks registered')
+  }
+}
+
+export default { name, inject, apply }

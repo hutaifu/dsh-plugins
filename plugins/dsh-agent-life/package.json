@@ -1,0 +1,10 @@
+{
+  "name": "dsh-agent-life",
+  "version": "0.1.0",
+  "description": "她自己的节奏：自己定接下来做什么/做到几点，主动回合从立场与兴趣里选题，夜深提醒留下东西。只读 stance/interest/creation，不写别家账本。",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" }, "engines": { "dsh": ">=0.2.0-rc.1" } },
+  "license": "MIT"
+}

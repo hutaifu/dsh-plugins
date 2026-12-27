@@ -1,0 +1,10 @@
+- insert:
+    - id: dsh-agent-stance
+      name: 'dsh-agent-stance'
+      config:
+        dataDir: 'D:/AI/soul/stance'
+        enabled: true
+        maxInjectBytes: 1800
+        order: 134
+        autoCapture: true
+        maxAutoEvents: 120

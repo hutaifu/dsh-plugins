@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Feiyu Voice",
+    "description": "Give the agent a voice: Edge TTS neural voices (no API key) with a Windows SAPI fallback when offline. One `say` tool call speaks out loud."
+  }
+}

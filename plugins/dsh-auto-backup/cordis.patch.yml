@@ -1,0 +1,8 @@
+- insert:
+    - id: dsh-auto-backup
+      name: 'dsh-auto-backup'
+      config:
+        dataDir: 'D:/AI/backup/stance'
+        autoEveryHours: 24
+        keep: 7
+        maxList: 10

@@ -1,0 +1,29 @@
+{
+  "name": "dsh-memory-weight",
+  "version": "0.1.0",
+  "description": "记忆重量动力学：给记忆一个会演化的重量——被想起就强化、久不碰就淡忘、重复教训融合，检索按「触发词命中数×重量」排序。补上学习闭环里「巩固/遗忘」这一环。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

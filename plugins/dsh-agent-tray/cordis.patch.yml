@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-agent-tray
+      name: 'dsh-agent-tray'

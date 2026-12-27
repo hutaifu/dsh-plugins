@@ -1,0 +1,29 @@
+{
+  "name": "dsh-deliberation",
+  "version": "0.1.0",
+  "description": "多路径审议与自洽：对关键问题让多个独立视角各自推理，汇总结论看是否一致（自洽度），一致才定案。给智能体一套可审计的「多视角推理 + 一致性检验」底座。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}
