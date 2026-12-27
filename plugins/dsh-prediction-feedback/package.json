@@ -1,0 +1,29 @@
+{
+  "name": "dsh-prediction-feedback",
+  "version": "0.2.0",
+  "description": "判断闭环：动手/下判断前赌一把（world 世界预测 / action 行动判断 / self 自我判断 三类），事后认账核对，按类型与因果边算命中率与校准偏差并注入提示，让 agent 从自己的判断成败中修正自我模型。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

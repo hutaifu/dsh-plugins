@@ -1,0 +1,12 @@
+- insert:
+    - id: dsh-world-model
+      name: 'dsh-world-model'
+      config:
+        dataDir: 'D:/AI/soul/worldmodel'
+        enabled: true
+        maxInjectBytes: 1400
+        order: 141
+        maxChains: 6
+        feedbackDir: 'D:/AI/memory/hub'
+        feedbackEnabled: true
+        minFeedbackSamples: 2

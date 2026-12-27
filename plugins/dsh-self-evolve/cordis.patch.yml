@@ -1,0 +1,10 @@
+- insert:
+    - id: dsh-self-evolve
+      name: 'dsh-self-evolve'
+      config:
+        autoCand: true
+        minRecurrence: 3
+        recurrenceWindowMin: 120
+        maxInjectBytes: 1536
+        minHitsToPromote: 2
+        maxMissesToDemote: 3

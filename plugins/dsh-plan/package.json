@@ -1,0 +1,29 @@
+{
+  "name": "dsh-plan",
+  "version": "0.3.0",
+  "description": "规划引擎：把目标分解成带步骤状态的计划，带目标锚（完成判据+不做项）、中途拍板记进决策账本、步骤与锚的漂移读数，支持失败重规划与跨会话持久化，并把活跃计划的进度与漂移注入提示。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

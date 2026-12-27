@@ -1,0 +1,3 @@
+- insert:
+    - id: model-adaptive-prompt
+      name: '@local/dsh-model-adaptive-prompt'

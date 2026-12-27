@@ -1,0 +1,52 @@
+{
+    "name":  "dsh-vcp-memory",
+    "version":  "0.4.17",
+    "description":  "把 VCP 的「推送式上下文 + 记忆门」搬到 DSH：每个 model step 注入「此刻 / 账本最后一条 / 索引规模 / 按本轮命中的旧事（逐字 + 指针）」，并定时增量建索引。只读，不替你写记忆。",
+    "type":  "module",
+    "main":  "lib/index.js",
+    "exports":  {
+                    ".":  "./lib/index.js",
+                    "./vault":  "./lib/vault.mjs",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "lib/",
+                  "cordis.patch.yml",
+                  "README.md"
+              ],
+    "keywords":  [
+                     "deepseek-harness",
+                     "dsh",
+                     "dsh-plugin",
+                     "vcp",
+                     "memory",
+                     "context",
+                     "gravity"
+                 ],
+    "license":  "MIT",
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "scripts":  {
+                    "verify":  "node verify.mjs",
+                    "bench":  "node bench-recall.mjs",
+                    "check":  "node check-heartbeat.mjs",
+                    "review":  "node autopilot.mjs --review-now",
+                    "report":  "node report.mjs",
+                    "audit":  "node audit.mjs",
+                    "preview":  "node preview.mjs"
+                },
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "cordis.patch.yml"
+                           },
+                "engines":  {
+                                "dsh":  "\u003e=0.2.0-rc.1"
+                            },
+                "compatibility":  {
+                                      "dshReleases":  {
+                                                          "0.2.1-rc.2":  "compatible"
+                                                      }
+                                  }
+            }
+}

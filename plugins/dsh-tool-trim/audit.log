@@ -1,0 +1,1156 @@
+2026-11-20T14:25:15.505Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=99 after=73 hidden=26 stillVisible=0 notInScope=0
+2026-11-20T15:07:51.251Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=99 after=73 hidden=26 stillVisible=0 notInScope=0
+2026-11-20T15:17:39.776Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=74 hidden=26 stillVisible=0 notInScope=0
+2026-11-20T15:26:25.385Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=74 hidden=26 stillVisible=0 notInScope=0
+2026-11-20T15:46:33.584Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T16:05:33.055Z agent=session-c4855535-50dd-43e2-a808-5c2427cb0ae5 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T16:27:37.371Z agent=session-2a169edd-fb56-4ccf-98d7-a4facaa0b42a before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T16:28:00.741Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T16:28:26.202Z agent=session-c4855535-50dd-43e2-a808-5c2427cb0ae5 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T16:45:00.645Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T16:48:43.527Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T16:58:09.477Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T17:06:17.640Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T17:36:47.013Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T17:53:40.859Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T17:58:04.940Z agent=session-2a169edd-fb56-4ccf-98d7-a4facaa0b42a before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T17:58:07.787Z agent=session-1144efd5-c9ff-4a5a-b1f2-55cd1dd9fefd before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T17:58:08.408Z agent=session-c63a58ba-d581-4665-aa51-d294e8e8f523 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-20T17:58:10.745Z agent=session-1f6e6254-937f-4d1c-b2b8-2ed39616dbeb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T18:26:09.365Z agent=session-2a169edd-fb56-4ccf-98d7-a4facaa0b42a before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T18:26:34.173Z agent=session-a1a7e7e1-69d0-4575-a315-2ea7350affc0 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T18:36:40.640Z agent=session-c4855535-50dd-43e2-a808-5c2427cb0ae5 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-20T18:36:46.042Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-20T18:49:09.693Z agent=session-a1a7e7e1-69d0-4575-a315-2ea7350affc0 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T01:28:55.746Z agent=session-a1a7e7e1-69d0-4575-a315-2ea7350affc0 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T02:14:58.713Z agent=session-dc48fb40-0cf9-4dd1-9948-aaa2da6ee3b8 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T02:15:01.509Z agent=session-093923e6-09c3-4111-844c-ccac31290fb8 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T02:55:34.204Z agent=session-093923e6-09c3-4111-844c-ccac31290fb8 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T02:58:50.387Z agent=session-093923e6-09c3-4111-844c-ccac31290fb8 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T03:23:47.042Z agent=session-dc48fb40-0cf9-4dd1-9948-aaa2da6ee3b8 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T03:24:05.412Z agent=session-dc48fb40-0cf9-4dd1-9948-aaa2da6ee3b8 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T03:57:50.087Z agent=session-dc48fb40-0cf9-4dd1-9948-aaa2da6ee3b8 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T04:20:58.288Z agent=session-dc48fb40-0cf9-4dd1-9948-aaa2da6ee3b8 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T09:52:08.608Z agent=session-dc48fb40-0cf9-4dd1-9948-aaa2da6ee3b8 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T09:52:38.785Z agent=session-dc48fb40-0cf9-4dd1-9948-aaa2da6ee3b8 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T09:52:59.864Z agent=session-d3e19cfc-8b66-49e0-bc8e-84773be0c8de before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T10:14:56.510Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T10:44:14.922Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T10:44:23.898Z agent=session-f86196b9-60f3-4924-86b0-1723e0c31779 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T10:57:34.686Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T11:10:38.967Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T12:16:37.441Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T12:49:30.857Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T13:04:22.575Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T13:46:22.879Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T13:47:07.617Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T14:01:30.272Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T14:05:07.354Z agent=session-093923e6-09c3-4111-844c-ccac31290fb8 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T14:05:12.090Z agent=session-58a47ced-c66e-42ec-8cee-edfeaeaeeafb before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T14:05:20.398Z agent=session-dc48fb40-0cf9-4dd1-9948-aaa2da6ee3b8 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T14:05:21.133Z agent=session-d3e19cfc-8b66-49e0-bc8e-84773be0c8de scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T14:05:22.134Z agent=session-a1a7e7e1-69d0-4575-a315-2ea7350affc0 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-21T14:32:08.711Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T14:48:53.029Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T14:51:56.914Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:00:01.104Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:02:22.937Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:07:31.741Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:11:09.497Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:20:49.915Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:23:50.076Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:32:12.717Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:45:34.695Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:48:55.995Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:51:00.580Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T15:52:16.953Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T16:10:25.775Z agent=session-fa1ed090-c186-4361-9f77-9697c6d2e28d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-21T16:10:39.177Z agent=session-2abb8385-2fa9-44b5-a4ea-348cd93a0f1f before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T02:44:56.595Z agent=session-2abb8385-2fa9-44b5-a4ea-348cd93a0f1f before=99 after=72 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T03:14:26.158Z agent=session-2abb8385-2fa9-44b5-a4ea-348cd93a0f1f before=99 after=72 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T03:24:31.035Z agent=session-2abb8385-2fa9-44b5-a4ea-348cd93a0f1f before=99 after=72 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T03:24:39.418Z agent=session-bfcb0bc2-e79a-4c43-9132-f2d1e62164d9 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T03:52:32.712Z agent=session-112acba5-96d0-466f-a540-d519870cffee before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T04:21:39.587Z agent=session-112acba5-96d0-466f-a540-d519870cffee before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T04:21:43.343Z agent=session-bfcb0bc2-e79a-4c43-9132-f2d1e62164d9 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-22T08:34:08.964Z agent=session-e18f536a-8ddf-4f13-8071-a93dd14ffa30 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T08:44:39.013Z agent=session-082f8ddb-35a3-430c-a0ec-47ea7c1e6aa4 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T09:05:49.804Z agent=session-082f8ddb-35a3-430c-a0ec-47ea7c1e6aa4 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T09:06:03.107Z agent=session-30dc3f3b-97cc-49bd-a574-c51377a3d323 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T10:26:19.206Z agent=session-082f8ddb-35a3-430c-a0ec-47ea7c1e6aa4 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T10:26:26.821Z agent=session-e20189f5-a6f4-4ac2-953c-a2d8bc3be0e9 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T11:37:39.851Z agent=session-e20189f5-a6f4-4ac2-953c-a2d8bc3be0e9 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, working_directory
+2026-11-22T11:58:08.445Z agent=session-082f8ddb-35a3-430c-a0ec-47ea7c1e6aa4 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T11:58:12.143Z agent=session-55971cc8-4474-419f-9bda-c4c1e0bf71ab before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T12:55:43.421Z agent=session-55971cc8-4474-419f-9bda-c4c1e0bf71ab before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T13:25:42.592Z agent=session-55971cc8-4474-419f-9bda-c4c1e0bf71ab before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T13:26:28.542Z agent=session-e97dbe26-7c70-4356-838e-1b39a81bcd87 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T13:32:51.046Z agent=session-93a1277e-3c85-4f2f-b5c3-5343f0bf57bf before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T13:33:02.327Z agent=session-cc440ae8-e7dd-4c14-a5d7-ae6042bd8b49 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T13:33:05.278Z agent=session-6c176434-14bd-4a99-8698-907287f0b4a1 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T14:11:24.727Z agent=session-6c176434-14bd-4a99-8698-907287f0b4a1 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T14:17:56.829Z agent=session-05365e06-7fdd-4db9-823f-1f654f603bd2 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T14:22:28.818Z agent=session-9364de3f-18e1-430c-ad1d-de1e4a468a51 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T14:50:29.148Z agent=session-9364de3f-18e1-430c-ad1d-de1e4a468a51 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T14:50:33.187Z agent=session-61f87578-2218-489c-aeee-f08c320416ce before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T14:59:37.212Z agent=session-9364de3f-18e1-430c-ad1d-de1e4a468a51 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T15:00:01.057Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T15:01:05.714Z agent=session-bec641c2-b12b-468d-a59f-a0889890a1b3 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T15:08:49.212Z agent=session-9364de3f-18e1-430c-ad1d-de1e4a468a51 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T15:08:56.859Z agent=session-bec641c2-b12b-468d-a59f-a0889890a1b3 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T15:08:59.492Z agent=session-b55c3fc6-08ac-462d-aac4-1f7459961607 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T15:20:59.771Z agent=session-9364de3f-18e1-430c-ad1d-de1e4a468a51 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T15:21:13.225Z agent=session-76ec73c3-6dfb-45fd-bee3-f149f450657c before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-22T23:54:25.146Z agent=session-76ec73c3-6dfb-45fd-bee3-f149f450657c before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-23T00:35:42.046Z agent=session-9364de3f-18e1-430c-ad1d-de1e4a468a51 before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-23T00:48:59.222Z agent=session-4f1427c1-bfe2-4433-bb46-1e83b5ef366d before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-23T01:24:46.977Z agent=session-68f22e8d-8b01-4c39-92b8-1e06153c12df before=100 after=73 hidden=27 stillVisible=0 notInScope=0
+2026-11-28T06:34:30.743Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, edit, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, pwsh, read, read_image, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, web_fetch, web_search, working_directory, write
+2026-11-28T06:38:47.975Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 scope=? result=ERROR tools.restrict() names unknown global tools "schedule_edit", "wait_agent"; known global tools: dsh_ntr__acp_tool_call, edit, load_workspace_dependencies, local_model_control, mcp__nuphus-mcp__browser_back, mcp__nuphus-mcp__browser_click, mcp__nuphus-mcp__browser_close, mcp__nuphus-mcp__browser_cookies_get, mcp__nuphus-mcp__browser_cookies_set, mcp__nuphus-mcp__browser_drag_files, mcp__nuphus-mcp__browser_evaluate, mcp__nuphus-mcp__browser_exec, mcp__nuphus-mcp__browser_extract, mcp__nuphus-mcp__browser_forward, mcp__nuphus-mcp__browser_import_cookies, mcp__nuphus-mcp__browser_list_downloads, mcp__nuphus-mcp__browser_list_tabs, mcp__nuphus-mcp__browser_navigate, mcp__nuphus-mcp__browser_new_tab, mcp__nuphus-mcp__browser_press, mcp__nuphus-mcp__browser_screenshot, mcp__nuphus-mcp__browser_scroll, mcp__nuphus-mcp__browser_snapshot, mcp__nuphus-mcp__browser_switch_tab, mcp__nuphus-mcp__browser_type, mcp__nuphus-mcp__browser_upload, mcp__nuphus-mcp__browser_wait_for, mcp__nuphus-mcp__desktop_clipboard_clean, mcp__nuphus-mcp__desktop_clipboard_write, mcp__nuphus-mcp__desktop_input, mcp__nuphus-mcp__desktop_mouse, mcp__nuphus-mcp__desktop_mouse_drag, mcp__nuphus-mcp__desktop_perceive, mcp__nuphus-mcp__desktop_screen_size, mcp__nuphus-mcp__desktop_screenshot, mcp__nuphus-mcp__desktop_semantic_action, mcp__nuphus-mcp__desktop_semantic_candidate, mcp__nuphus-mcp__desktop_semantic_execute, mcp__nuphus-mcp__desktop_semantic_observe, mcp__nuphus-mcp__desktop_target_bind, mcp__nuphus-mcp__desktop_targets_list, mcp__nuphus-mcp__desktop_verify_state, mcp__nuphus-mcp__desktop_vision, mcp__nuphus-mcp__desktop_window_activate, mcp__nuphus-mcp__desktop_window_info, mcp__nuphus-mcp__desktop_window_move, mcp__nuphus-mcp__desktop_window_resize, mcp__nuphus-mcp__desktop_window_screenshot, mcp__nuphus-mcp__desktop_windows_list, pwsh, read, read_image, say, see_now, team_task_create, team_task_get, team_task_list, team_task_update, vision_bootstrap, vision_colors, vision_crop, vision_describe, vision_detect, vision_extract_foreground, vision_ground, vision_html_screenshot, vision_long_screenshot_ocr, vision_materialize, vision_ocr, vision_pixel_diff, vision_present, vision_trace, web_fetch, web_search, working_directory, write
+2026-11-28T06:45:03.749Z agent=session-d6e77694-63b7-410e-93c7-32d5b9741f8c before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+
+2026-11-28T07:05:23.191Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 before=77 after=52 hidden=25 stillVisible=0 notInScope=2
+2026-11-28T07:21:55.300Z agent=session-ae842ea6-55c3-497f-bf2a-28f4fb348246 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-28T07:47:46.937Z agent=session-9d6390a0-d596-4c45-8699-f4df3ca33f18 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-28T10:12:04.638Z agent=session-5e78642d-9309-460d-84fe-53871d1bd424 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-28T10:12:26.239Z agent=session-5e78642d-9309-460d-84fe-53871d1bd424 before=77 after=52 hidden=25 stillVisible=0 notInScope=2
+2026-11-28T10:34:55.986Z agent=session-0bb31cce-c8ef-4dda-838a-1e4269078fd2 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T01:02:25.598Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T01:02:30.467Z agent=session-0bb31cce-c8ef-4dda-838a-1e4269078fd2 before=77 after=52 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T01:17:03.307Z agent=session-02ff3d83-04f8-489b-a34d-405b104a4ed2 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T01:17:27.648Z agent=session-f59d4849-d884-4244-87fe-3be3e557ede2 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T06:21:58.721Z agent=session-5e78642d-9309-460d-84fe-53871d1bd424 before=77 after=52 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T06:22:01.468Z agent=session-57f7870a-9a37-482c-8b03-306bda9796d2 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T06:22:16.675Z agent=session-9d6390a0-d596-4c45-8699-f4df3ca33f18 before=77 after=52 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T06:22:25.668Z agent=session-ae842ea6-55c3-497f-bf2a-28f4fb348246 before=77 after=52 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T06:22:29.598Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 before=77 after=52 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T06:30:32.705Z agent=session-16915ebc-21a2-41ab-89b6-40dd7a1c4481 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T07:06:52.025Z agent=session-16915ebc-21a2-41ab-89b6-40dd7a1c4481 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T07:14:50.774Z agent=session-16915ebc-21a2-41ab-89b6-40dd7a1c4481 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T07:20:45.699Z agent=session-16915ebc-21a2-41ab-89b6-40dd7a1c4481 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T07:30:09.531Z agent=session-16915ebc-21a2-41ab-89b6-40dd7a1c4481 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T07:57:18.682Z agent=session-16915ebc-21a2-41ab-89b6-40dd7a1c4481 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T07:59:58.835Z agent=session-16915ebc-21a2-41ab-89b6-40dd7a1c4481 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T08:02:41.591Z agent=session-deb31ef4-49fe-4439-a4b7-fdd428e0b938 before=101 after=74 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T09:02:50.578Z agent=session-deb31ef4-49fe-4439-a4b7-fdd428e0b938 before=102 after=75 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T09:20:39.551Z agent=session-599fa2ef-b4c8-4345-b2c2-c8ac7a91cd42 before=102 after=75 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T09:22:40.818Z agent=session-9d6390a0-d596-4c45-8699-f4df3ca33f18 before=78 after=53 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T09:22:45.709Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 before=78 after=53 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T09:28:58.628Z agent=session-599fa2ef-b4c8-4345-b2c2-c8ac7a91cd42 before=78 after=53 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T09:53:35.560Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 before=78 after=53 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T09:59:46.996Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 before=78 after=53 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T09:59:50.015Z agent=session-599fa2ef-b4c8-4345-b2c2-c8ac7a91cd42 before=78 after=53 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T10:32:11.731Z agent=session-599fa2ef-b4c8-4345-b2c2-c8ac7a91cd42 before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T10:47:58.609Z agent=session-599fa2ef-b4c8-4345-b2c2-c8ac7a91cd42 before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T10:48:01.310Z agent=session-d360b1f1-af7b-47ce-b53d-f94e941c32a9 before=102 after=75 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T11:16:17.787Z agent=session-7003af79-5261-49f6-8194-c3c1a94347fb before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T11:17:34.097Z agent=session-7003af79-5261-49f6-8194-c3c1a94347fb before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T11:17:35.927Z agent=session-57f7870a-9a37-482c-8b03-306bda9796d2 before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T11:18:09.549Z agent=session-d360b1f1-af7b-47ce-b53d-f94e941c32a9 before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T11:28:10.646Z agent=session-d360b1f1-af7b-47ce-b53d-f94e941c32a9 before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T11:28:43.995Z agent=session-599fa2ef-b4c8-4345-b2c2-c8ac7a91cd42 before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T11:31:42.591Z agent=session-57f7870a-9a37-482c-8b03-306bda9796d2 before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T11:31:44.899Z agent=session-dc354e43-7d03-4a4d-b8e7-92f50bcf3f13 before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T11:48:50.982Z agent=session-dc354e43-7d03-4a4d-b8e7-92f50bcf3f13 before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T12:16:51.798Z agent=session-cd71586d-beb0-40af-a3dc-b5f7da1abd5f before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-29T13:22:35.606Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-29T15:00:01.421Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T11:42:45.162Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-30T13:07:11.525Z agent=session-92dbe5b3-f030-4fc4-944e-d78ba9401236 before=79 after=54 hidden=25 stillVisible=0 notInScope=2
+2026-11-30T13:07:41.829Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T13:20:15.310Z agent=session-2cc60f23-551f-4686-ae3f-174d733d35ac before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T13:20:18.402Z agent=session-cd71586d-beb0-40af-a3dc-b5f7da1abd5f before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T13:23:29.053Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 before=103 after=76 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T14:10:30.462Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 before=102 after=77 hidden=25 stillVisible=0 notInScope=2
+2026-11-30T14:14:08.646Z agent=session-b90144b0-6f71-4f58-b319-87e9657e0c99 before=126 after=99 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T14:27:05.010Z agent=ag1 scope=? result=NOOP allow=4/4
+2026-11-30T14:27:17.095Z agent=ag1 scope=? result=NOOP allow=3/3
+2026-11-30T14:27:17.097Z agent=ag2 restrictable=3 hidden=1 stillVisible=0 notInScope=26
+2026-11-30T14:27:17.098Z agent=ag3 restrictable=2 hidden=1 stillVisible=0 notInScope=26
+2026-11-30T14:27:17.098Z agent=ag4 restrictable=2 hidden=1 stillVisible=0 notInScope=26
+2026-11-30T14:27:17.099Z agent=ag5 scope=? result=ERROR restrict boom
+2026-11-30T14:41:57.960Z agent=ag1 scope=? result=NOOP allow=3/3
+2026-11-30T14:41:57.962Z agent=ag2 restrictable=3 hidden=1 stillVisible=0 notInScope=26
+2026-11-30T14:41:57.963Z agent=ag3 restrictable=2 hidden=1 stillVisible=0 notInScope=26
+2026-11-30T14:41:57.964Z agent=ag4 restrictable=2 hidden=1 stillVisible=0 notInScope=26
+2026-11-30T14:41:57.965Z agent=ag5 scope=? result=ERROR restrict boom
+2026-11-30T14:47:29.911Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 restrictable=102 hidden=25 stillVisible=0 notInScope=2
+2026-11-30T14:47:33.145Z agent=session-f670bdea-4e28-4a9b-bfb2-83f76301de79 restrictable=126 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T14:47:38.291Z agent=session-b90144b0-6f71-4f58-b319-87e9657e0c99 restrictable=126 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T15:00:01.072Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=126 hidden=27 stillVisible=0 notInScope=0
+2026-11-30T15:02:57.855Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 restrictable=102 hidden=25 stillVisible=0 notInScope=2
+2026-11-30T15:40:41.508Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-11-30T16:04:24.035Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-11-30T16:05:49.721Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-12-01T11:04:06.048Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-12-01T11:10:48.522Z agent=session-f670bdea-4e28-4a9b-bfb2-83f76301de79 restrictable=134 hidden=27 stillVisible=0 notInScope=0
+2026-12-01T11:10:51.774Z agent=session-f670bdea-4e28-4a9b-bfb2-83f76301de79 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-12-01T11:46:15.639Z agent=session-f670bdea-4e28-4a9b-bfb2-83f76301de79 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-12-01T13:56:28.177Z agent=session-4d567068-8aea-4c6e-802f-f906e8541984 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-12-01T13:57:48.347Z agent=session-f8781cad-29c2-4632-b764-6db4b06c8934 restrictable=134 hidden=27 stillVisible=0 notInScope=0
+2026-12-01T13:57:56.535Z agent=session-f8781cad-29c2-4632-b764-6db4b06c8934 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-12-01T13:58:30.111Z agent=session-f8781cad-29c2-4632-b764-6db4b06c8934 restrictable=133 hidden=27 stillVisible=0 notInScope=0
+2026-12-01T13:58:48.208Z agent=session-2cc60f23-551f-4686-ae3f-174d733d35ac restrictable=133 hidden=27 stillVisible=0 notInScope=0
+2026-12-01T13:59:44.516Z agent=session-f8781cad-29c2-4632-b764-6db4b06c8934 restrictable=110 hidden=25 stillVisible=0 notInScope=2
+2026-12-01T13:59:47.598Z agent=session-f8781cad-29c2-4632-b764-6db4b06c8934 restrictable=133 hidden=27 stillVisible=0 notInScope=0
+2026-12-01T15:00:01.341Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=137 hidden=27 stillVisible=0 notInScope=0
+2026-12-01T15:08:57.082Z agent=session-f8781cad-29c2-4632-b764-6db4b06c8934 restrictable=147 hidden=27 stillVisible=0 notInScope=0
+2026-12-02T11:17:42.259Z agent=session-f8781cad-29c2-4632-b764-6db4b06c8934 restrictable=160 hidden=27 stillVisible=0 notInScope=0
+2026-12-02T13:24:19.309Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=173 hidden=27 stillVisible=0 notInScope=0
+2026-12-02T13:24:21.887Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=149 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T13:55:52.271Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=159 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T14:10:08.278Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=160 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T14:12:00.111Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=160 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T14:13:39.790Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=160 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T14:20:47.585Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T15:00:01.059Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-02T15:32:01.399Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T15:34:14.355Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T15:46:53.915Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-02T15:48:07.125Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T11:35:41.835Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T11:39:54.099Z agent=session-135d51ad-1194-44d0-874c-cba06312aa2b restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T11:39:57.114Z agent=session-135d51ad-1194-44d0-874c-cba06312aa2b restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T12:20:06.844Z agent=session-135d51ad-1194-44d0-874c-cba06312aa2b restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T13:40:49.286Z agent=session-01a02bab-3bbd-4f24-8985-4f5267791081 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T13:51:13.870Z agent=session-01a02bab-3bbd-4f24-8985-4f5267791081 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T13:55:42.172Z agent=session-135d51ad-1194-44d0-874c-cba06312aa2b restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T13:56:01.204Z agent=session-01a02bab-3bbd-4f24-8985-4f5267791081 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T14:08:47.195Z agent=session-135d51ad-1194-44d0-874c-cba06312aa2b restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T14:09:59.720Z agent=session-01a02bab-3bbd-4f24-8985-4f5267791081 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T14:15:34.444Z agent=session-1244141a-9b75-48fc-9bda-b61f5ec51170 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T14:18:59.022Z agent=session-e948060a-b425-4952-aede-7bf0e9b1e6ef restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T14:23:26.601Z agent=session-7219a391-4539-4097-9a79-256210ec0e96 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T14:23:29.220Z agent=session-7219a391-4539-4097-9a79-256210ec0e96 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T15:11:02.882Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T15:11:07.871Z agent=session-7219a391-4539-4097-9a79-256210ec0e96 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T15:16:46.381Z agent=session-7219a391-4539-4097-9a79-256210ec0e96 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T15:29:36.873Z agent=session-135d51ad-1194-44d0-874c-cba06312aa2b restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T15:29:41.584Z agent=session-dfb1d5aa-c8d3-4641-a063-eb52c2239174 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T15:29:53.089Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=185 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T15:29:55.429Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T15:37:55.601Z agent=session-af6b0b1c-232b-4ab5-a311-2e2a967929cf restrictable=184 hidden=27 stillVisible=0 notInScope=0
+2026-12-03T15:38:18.882Z agent=session-7003af79-5261-49f6-8194-c3c1a94347fb restrictable=161 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T15:59:06.441Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T16:04:54.214Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T16:09:19.246Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T16:12:25.962Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T16:18:00.109Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T16:22:58.399Z agent=session-f670bdea-4e28-4a9b-bfb2-83f76301de79 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-03T16:24:20.157Z agent=session-13d044a6-7f29-41c5-83d3-a9008dc7381f restrictable=205 hidden=27 stillVisible=0 notInScope=0
+2026-12-04T11:03:16.449Z agent=session-13d044a6-7f29-41c5-83d3-a9008dc7381f restrictable=205 hidden=27 stillVisible=0 notInScope=0
+2026-12-04T11:23:19.536Z agent=session-135d51ad-1194-44d0-874c-cba06312aa2b restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T11:23:26.580Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T11:31:22.551Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T11:49:11.789Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T12:01:22.189Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T12:50:29.907Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T13:05:31.902Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T13:11:27.105Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T13:15:17.083Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T13:33:33.266Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T13:46:18.146Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=181 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T14:04:31.082Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-04T15:00:01.053Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-04T15:04:06.799Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T02:29:30.608Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T04:38:52.760Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T05:00:18.851Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T06:22:50.609Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T07:20:29.653Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T07:21:33.968Z agent=session-4ff11138-08d9-432c-bc4e-cfb734c2d0f7 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-05T08:59:10.778Z agent=session-4ff11138-08d9-432c-bc4e-cfb734c2d0f7 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-05T09:05:37.467Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T09:10:06.614Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T09:21:56.025Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T09:54:55.176Z agent=session-d5ac43fa-2285-411c-ae41-0ff732f85860 restrictable=182 hidden=25 stillVisible=0 notInScope=2
+2026-12-05T10:05:04.069Z agent=session-4ff11138-08d9-432c-bc4e-cfb734c2d0f7 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-05T10:07:38.776Z agent=session-697313e9-9593-4380-9c97-382d44f911d6 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-05T10:47:39.704Z agent=session-697313e9-9593-4380-9c97-382d44f911d6 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-05T11:35:21.601Z agent=session-697313e9-9593-4380-9c97-382d44f911d6 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-05T11:35:24.335Z agent=session-af6b0b1c-232b-4ab5-a311-2e2a967929cf restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-05T15:00:01.330Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-06T02:06:38.523Z agent=session-af6b0b1c-232b-4ab5-a311-2e2a967929cf restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-06T13:18:23.437Z agent=session-af6b0b1c-232b-4ab5-a311-2e2a967929cf restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-06T13:29:39.806Z agent=session-af6b0b1c-232b-4ab5-a311-2e2a967929cf restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-06T13:32:51.862Z agent=session-42b3e3ad-1e4a-427b-a5db-7429580ce074 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-06T13:41:35.607Z agent=session-af6b0b1c-232b-4ab5-a311-2e2a967929cf restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-06T13:42:04.119Z agent=session-42b3e3ad-1e4a-427b-a5db-7429580ce074 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-06T15:00:01.287Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-06T19:57:15.978Z agent=session-42b3e3ad-1e4a-427b-a5db-7429580ce074 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T00:10:20.980Z agent=session-42b3e3ad-1e4a-427b-a5db-7429580ce074 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T00:17:18.598Z agent=session-2c561447-dd65-4f5f-b324-45d53cd484a7 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T11:27:23.274Z agent=session-c85483f2-e9ba-4b91-99ac-cd9a272145fe restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T12:23:00.333Z agent=session-1a379537-98a0-4ee4-8bfe-355a92f0d2a9 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T12:25:32.668Z agent=session-42b3e3ad-1e4a-427b-a5db-7429580ce074 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T12:26:21.712Z agent=session-1a379537-98a0-4ee4-8bfe-355a92f0d2a9 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T13:59:46.726Z agent=session-c7935404-b18e-4944-a244-ee1b5bb7b891 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T14:01:23.597Z agent=session-c7935404-b18e-4944-a244-ee1b5bb7b891 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T14:01:25.051Z agent=session-42326eda-4861-4779-845a-1f33580806ab restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T14:02:50.798Z agent=session-42b3e3ad-1e4a-427b-a5db-7429580ce074 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T14:04:36.161Z agent=session-1a379537-98a0-4ee4-8bfe-355a92f0d2a9 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T14:04:39.298Z agent=session-2c561447-dd65-4f5f-b324-45d53cd484a7 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T15:00:01.033Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-07T23:51:39.399Z agent=session-42b3e3ad-1e4a-427b-a5db-7429580ce074 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T13:37:52.225Z agent=session-42131591-ca97-4787-82b9-86c2d2a56ba4 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T13:43:25.648Z agent=session-42326eda-4861-4779-845a-1f33580806ab restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T13:43:27.314Z agent=session-1a379537-98a0-4ee4-8bfe-355a92f0d2a9 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:04:34.951Z agent=session-b54cf6e6-6055-4713-94a5-53c43ec0414c restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:04:48.890Z agent=session-b54cf6e6-6055-4713-94a5-53c43ec0414c restrictable=176 hidden=25 stillVisible=0 notInScope=2
+2026-12-08T14:06:54.423Z agent=session-af6b0b1c-232b-4ab5-a311-2e2a967929cf restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:09:19.773Z agent=session-c7935404-b18e-4944-a244-ee1b5bb7b891 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:11:15.902Z agent=session-4109d6d8-919c-4caf-9d8c-001a7e8146d1 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:21:29.179Z agent=session-4109d6d8-919c-4caf-9d8c-001a7e8146d1 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:21:36.276Z agent=session-119a170e-88c8-4dab-9921-39e4edb1cb29 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:35:14.761Z agent=session-4109d6d8-919c-4caf-9d8c-001a7e8146d1 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:35:20.083Z agent=session-119a170e-88c8-4dab-9921-39e4edb1cb29 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:49:59.723Z agent=session-4109d6d8-919c-4caf-9d8c-001a7e8146d1 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T14:50:21.050Z agent=session-119a170e-88c8-4dab-9921-39e4edb1cb29 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T15:00:01.137Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T15:03:32.964Z agent=session-119a170e-88c8-4dab-9921-39e4edb1cb29 restrictable=205 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T15:14:46.529Z agent=session-4109d6d8-919c-4caf-9d8c-001a7e8146d1 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T15:14:48.858Z agent=session-b54cf6e6-6055-4713-94a5-53c43ec0414c restrictable=176 hidden=25 stillVisible=0 notInScope=2
+2026-12-08T15:18:09.239Z agent=session-42326eda-4861-4779-845a-1f33580806ab restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T15:18:16.921Z agent=session-c7935404-b18e-4944-a244-ee1b5bb7b891 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-08T15:18:19.987Z agent=session-1a379537-98a0-4ee4-8bfe-355a92f0d2a9 restrictable=206 hidden=27 stillVisible=0 notInScope=0
+2026-12-16T08:10:28.069Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T08:10:28.362Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T08:10:46.053Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T08:10:46.321Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T08:10:46.321Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T08:34:24.656Z agent=ag1 scope=? result=NOOP allow=3/3
+2026-12-16T08:34:24.658Z agent=ag2 restrictable=3 hidden=1 stillVisible=0 notInScope=26
+2026-12-16T08:34:24.659Z agent=ag3 restrictable=2 hidden=1 stillVisible=0 notInScope=26
+2026-12-16T08:34:24.660Z agent=ag4 restrictable=2 hidden=1 stillVisible=0 notInScope=26
+2026-12-16T08:34:24.662Z agent=ag5 scope=? result=ERROR restrict boom
+2026-12-16T11:48:45.950Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T11:48:46.216Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T11:57:12.905Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T11:57:13.183Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T11:57:29.881Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T11:57:30.137Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T11:57:30.137Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T11:58:52.563Z agent=session-e1f53c3f-24ad-4ca6-9467-097f224e7b3d scope=? result=SKIP_NO_VIEW
+2026-12-16T11:58:52.823Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-16T11:58:52.823Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T11:58:52.823Z agent=session-e1f53c3f-24ad-4ca6-9467-097f224e7b3d scope=? result=SKIP_NO_VIEW
+2026-12-16T12:00:52.678Z agent=session-e1f53c3f-24ad-4ca6-9467-097f224e7b3d scope=? result=SKIP_NO_VIEW
+2026-12-16T12:00:52.973Z agent=session-e1f53c3f-24ad-4ca6-9467-097f224e7b3d scope=? result=SKIP_NO_VIEW
+2026-12-16T12:01:43.217Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:01:43.481Z agent=session-e1f53c3f-24ad-4ca6-9467-097f224e7b3d scope=? result=SKIP_NO_VIEW
+2026-12-16T12:01:43.481Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:34:28.738Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:34:28.993Z agent=session-e1f53c3f-24ad-4ca6-9467-097f224e7b3d scope=? result=SKIP_NO_VIEW
+2026-12-16T12:34:28.993Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:34:28.994Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:45:06.827Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:45:07.084Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:45:47.800Z agent=session-50812960-8a21-4cfd-8920-28734bc5115c scope=? result=SKIP_NO_VIEW
+2026-12-16T12:45:48.056Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:45:48.056Z agent=session-50812960-8a21-4cfd-8920-28734bc5115c scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:20.817Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:21.070Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:24.060Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:24.367Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:24.368Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:27.983Z agent=session-c769b06c-a664-4f24-83ef-0f5b623aa8e0 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:28.244Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:28.244Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:28.244Z agent=session-c769b06c-a664-4f24-83ef-0f5b623aa8e0 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:32.628Z agent=session-50812960-8a21-4cfd-8920-28734bc5115c scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:32.882Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:32.882Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:32.883Z agent=session-c769b06c-a664-4f24-83ef-0f5b623aa8e0 scope=? result=SKIP_NO_VIEW
+2026-12-16T12:59:32.883Z agent=session-50812960-8a21-4cfd-8920-28734bc5115c scope=? result=SKIP_NO_VIEW
+2026-12-16T15:00:01.653Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-16T15:00:02.154Z agent=session-9225d7f3-a738-4851-a8ae-a851529a5e6e scope=? result=SKIP_NO_VIEW
+2026-12-16T15:00:02.154Z agent=session-70e38e08-8e13-4df3-821a-83bf83fa8507 scope=? result=SKIP_NO_VIEW
+2026-12-16T15:00:02.154Z agent=session-c769b06c-a664-4f24-83ef-0f5b623aa8e0 scope=? result=SKIP_NO_VIEW
+2026-12-16T15:00:02.155Z agent=session-50812960-8a21-4cfd-8920-28734bc5115c scope=? result=SKIP_NO_VIEW
+2026-12-16T15:00:02.155Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-17T12:33:52.805Z agent=session-50812960-8a21-4cfd-8920-28734bc5115c scope=? result=SKIP_NO_VIEW
+2026-12-17T12:33:53.060Z agent=session-50812960-8a21-4cfd-8920-28734bc5115c scope=? result=SKIP_NO_VIEW
+2026-12-17T13:35:52.606Z agent=session-4c8994e2-41c0-44fb-a73e-4bfea91abb02 scope=? result=SKIP_NO_VIEW
+2026-12-17T13:35:52.867Z agent=session-50812960-8a21-4cfd-8920-28734bc5115c scope=? result=SKIP_NO_VIEW
+2026-12-17T13:35:52.867Z agent=session-4c8994e2-41c0-44fb-a73e-4bfea91abb02 scope=? result=SKIP_NO_VIEW
+2026-12-17T13:48:22.469Z agent=session-4c8994e2-41c0-44fb-a73e-4bfea91abb02 scope=? result=SKIP_NO_VIEW
+2026-12-17T13:48:22.779Z agent=session-4c8994e2-41c0-44fb-a73e-4bfea91abb02 scope=? result=SKIP_NO_VIEW
+2026-12-17T14:30:35.931Z agent=session-a79e57d7-8fa2-4ad5-bf84-dc2c62660f82 scope=? result=SKIP_NO_VIEW
+2026-12-17T14:30:36.190Z agent=session-4c8994e2-41c0-44fb-a73e-4bfea91abb02 scope=? result=SKIP_NO_VIEW
+2026-12-17T14:30:36.191Z agent=session-a79e57d7-8fa2-4ad5-bf84-dc2c62660f82 scope=? result=SKIP_NO_VIEW
+2026-12-17T15:00:01.581Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-17T15:00:01.996Z agent=session-4c8994e2-41c0-44fb-a73e-4bfea91abb02 scope=? result=SKIP_NO_VIEW
+2026-12-17T15:00:01.996Z agent=session-a79e57d7-8fa2-4ad5-bf84-dc2c62660f82 scope=? result=SKIP_NO_VIEW
+2026-12-17T15:00:01.996Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-18T11:27:22.462Z agent=session-a79e57d7-8fa2-4ad5-bf84-dc2c62660f82 scope=? result=SKIP_NO_VIEW
+2026-12-18T11:27:22.874Z agent=session-a79e57d7-8fa2-4ad5-bf84-dc2c62660f82 scope=? result=SKIP_NO_VIEW
+2026-12-18T11:59:35.184Z agent=session-b39a6c7b-ef81-45a1-a0f2-0e707b023c64 scope=? result=SKIP_NO_VIEW
+2026-12-18T11:59:35.437Z agent=session-a79e57d7-8fa2-4ad5-bf84-dc2c62660f82 scope=? result=SKIP_NO_VIEW
+2026-12-18T11:59:35.438Z agent=session-b39a6c7b-ef81-45a1-a0f2-0e707b023c64 scope=? result=SKIP_NO_VIEW
+2026-12-18T12:01:09.799Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-18T12:01:10.054Z agent=session-a79e57d7-8fa2-4ad5-bf84-dc2c62660f82 scope=? result=SKIP_NO_VIEW
+2026-12-18T12:01:10.054Z agent=session-b39a6c7b-ef81-45a1-a0f2-0e707b023c64 scope=? result=SKIP_NO_VIEW
+2026-12-18T12:01:10.054Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-18T15:00:01.674Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-18T15:00:02.154Z agent=session-a79e57d7-8fa2-4ad5-bf84-dc2c62660f82 scope=? result=SKIP_NO_VIEW
+2026-12-18T15:00:02.154Z agent=session-b39a6c7b-ef81-45a1-a0f2-0e707b023c64 scope=? result=SKIP_NO_VIEW
+2026-12-18T15:00:02.154Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-18T15:00:02.154Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-18T15:26:39.142Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-18T15:26:39.450Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-19T03:49:46.116Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-19T03:49:46.388Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-19T13:51:28.135Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-19T13:51:28.391Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-19T13:51:28.391Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-19T15:00:01.935Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-19T15:00:02.527Z agent=session-d06de975-6310-464d-ad8e-df359b23ba51 scope=? result=SKIP_NO_VIEW
+2026-12-19T15:00:02.527Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-19T15:00:02.527Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-20T02:20:55.851Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T02:20:56.109Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T09:29:24.498Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T09:29:24.761Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T09:29:24.761Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T09:34:44.818Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T09:34:44.819Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:01:10.513Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:01:10.513Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:01:50.141Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:01:50.141Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:03:02.391Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:03:02.391Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:04:02.086Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:04:02.086Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:10:11.574Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:10:11.574Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:11:51.870Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:11:51.870Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:20:04.504Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:20:04.504Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:22:04.571Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:22:04.572Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:23:45.868Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-20T10:23:45.868Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:54:27.455Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T10:54:27.749Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T11:26:27.939Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T11:26:28.204Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T11:26:28.204Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T13:22:57.659Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T13:22:57.918Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T13:33:27.704Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T13:33:27.963Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T13:33:27.964Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:14:30.103Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:14:30.390Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:38:22.239Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:38:22.497Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:38:22.498Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:54:25.393Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:54:25.393Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:55:58.927Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:55:58.927Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:58:16.290Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:58:16.290Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:59:27.440Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T14:59:27.440Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:00:01.578Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:00:01.913Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:00:01.913Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:00:01.913Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:03:16.917Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:03:17.235Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:10:02.901Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:10:03.168Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:10:03.168Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:12:02.252Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:12:02.252Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:14:17.072Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:14:17.072Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:16:15.712Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:16:15.712Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:18:43.895Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:18:44.163Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:18:44.163Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:18:44.163Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:18:55.322Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:18:55.322Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:18:55.322Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:22:00.293Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:22:00.293Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:22:00.294Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:35:04.530Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:35:04.530Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:35:04.530Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:42:16.858Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:42:17.134Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:43:55.393Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:43:55.653Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:43:55.653Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:44:03.585Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-20T15:44:03.851Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:44:03.851Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:44:03.851Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-20T15:52:46.365Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:52:46.365Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:52:46.366Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-20T15:52:47.408Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:52:47.409Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:52:47.409Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-20T15:55:20.471Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T15:55:20.471Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T15:55:20.472Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-20T16:12:23.803Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T16:12:23.804Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-20T16:12:23.804Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-20T16:20:50.953Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T16:20:51.259Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T16:22:06.493Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-20T16:22:06.748Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T16:22:06.749Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-20T16:32:55.422Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-20T16:32:55.691Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:11.643Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:11.933Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:22.600Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:22.861Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:22.862Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:23.945Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:24.207Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:24.208Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T12:43:24.208Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:44:46.053Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:44:46.053Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T12:44:46.053Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:46:52.887Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:46:52.888Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T12:46:52.888Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:49:10.477Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:49:10.478Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T12:49:10.478Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:50:19.929Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:50:19.929Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T12:50:19.929Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:52:22.553Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T12:52:22.553Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T12:52:22.553Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:07:14.079Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:07:14.079Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T13:07:14.079Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:02.645Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:02.903Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:02.904Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:02.904Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:02.904Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:05.690Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:05.948Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:05.948Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:05.949Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:05.949Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:11:05.949Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:13:39.397Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:13:39.410Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T13:13:39.410Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:13:39.411Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:13:39.411Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:15:37.522Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:15:37.523Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T13:15:37.523Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:15:37.523Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:15:37.523Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:17:28.539Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:17:28.540Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-21T13:17:28.540Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:17:28.540Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:17:28.540Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:59:58.332Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T13:59:58.642Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T14:06:02.997Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T14:06:03.326Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T15:00:01.560Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-21T15:00:01.892Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T15:00:01.892Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-21T15:46:43.668Z agent=session-3ebc4616-b9b7-4cd1-9050-998f97846fc0 scope=? result=SKIP_NO_VIEW
+2026-12-21T15:46:43.933Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T15:46:43.934Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-21T15:46:43.934Z agent=session-3ebc4616-b9b7-4cd1-9050-998f97846fc0 scope=? result=SKIP_NO_VIEW
+2026-12-21T16:37:39.788Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-21T16:37:40.041Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-21T16:37:40.042Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-21T16:37:40.042Z agent=session-3ebc4616-b9b7-4cd1-9050-998f97846fc0 scope=? result=SKIP_NO_VIEW
+2026-12-21T16:37:40.042Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-22T12:18:17.997Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-22T12:18:18.299Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-22T13:17:26.613Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-22T13:17:26.867Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-22T15:00:17.142Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-22T15:00:17.569Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-22T15:00:17.569Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-23T13:45:03.889Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-23T13:45:04.143Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-23T15:00:01.995Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-23T15:00:02.440Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-23T15:00:02.441Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:41:54.048Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:41:54.301Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:13.961Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:14.222Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:14.223Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:39.509Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:39.766Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:39.767Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:39.767Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:41.045Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:41.305Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:41.306Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:41.307Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:41.308Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:41.824Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:42.076Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:42.077Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:42.077Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:42.078Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:42.078Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:46.421Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:46.678Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:46.679Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:46.679Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:46.680Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:46.680Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T12:57:46.680Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:58:36.389Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T12:58:36.648Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:58:36.648Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:58:36.648Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:58:36.648Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T12:58:36.648Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T12:58:36.648Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T12:58:36.649Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T13:08:56.410Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:08:56.410Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:08:56.410Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:08:56.411Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T13:08:56.411Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T13:08:56.411Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:08:56.411Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T13:09:11.581Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:09:11.582Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:09:11.582Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:09:11.582Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T13:09:11.582Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T13:09:11.582Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:09:11.582Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:38.464Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:38.464Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:38.464Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:38.464Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:38.465Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:38.465Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:38.465Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:53.005Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:53.006Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:53.006Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:53.007Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:53.007Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:53.007Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:12:53.007Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T13:23:51.796Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:23:51.796Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:23:51.797Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:23:51.797Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T13:23:51.797Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T13:23:51.797Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:23:51.797Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:04.624Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:04.625Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:04.625Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:04.625Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:04.625Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:04.625Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:04.625Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:40.338Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:40.338Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:40.338Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:40.338Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:40.338Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:40.338Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T13:24:40.339Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.529Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.821Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.821Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.821Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.821Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.822Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.822Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.822Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:00:01.822Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:42.789Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.040Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.040Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.040Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.040Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.041Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.041Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.041Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.041Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:20:43.041Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:40:18.057Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.647Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.647Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.647Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.647Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.647Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.647Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.647Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.647Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:35.648Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.728Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.728Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.729Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.729Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.729Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.729Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.729Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.729Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:42:39.730Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.047Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.047Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.048Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.048Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.048Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.048Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.048Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.048Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:45.049Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.539Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.539Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.539Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.539Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.539Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.539Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.539Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.540Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:43:49.540Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.439Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.439Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.440Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.440Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.440Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.440Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.440Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.440Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:19.440Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.967Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.967Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.967Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.967Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.967Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.968Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.968Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.968Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:45:23.968Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.558Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.558Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.558Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.558Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.558Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.558Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.558Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.558Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:48.559Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.823Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.824Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.824Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.824Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.824Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.824Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.824Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.824Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:47:52.824Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.049Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.049Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.049Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.050Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.050Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.050Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.050Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.050Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:50.050Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.284Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.284Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.284Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.285Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.285Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.285Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.285Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.285Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:54.285Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.562Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.563Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.563Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.563Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.563Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.563Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.563Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.563Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:49:58.563Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.949Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.949Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.950Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.950Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.950Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.950Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.950Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.951Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:02.951Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.268Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.268Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.269Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.269Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.269Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.269Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.269Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.269Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:07.269Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.523Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.523Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.523Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.524Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.524Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.524Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.525Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.525Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:50:11.525Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.084Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.085Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.085Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.085Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.085Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.085Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.085Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.085Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:01.086Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.437Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.437Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.437Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.437Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.437Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.437Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.437Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.438Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:36.438Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.458Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.458Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.459Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.459Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.459Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.459Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.459Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.459Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:41.459Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.240Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.240Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.241Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.241Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.241Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.241Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.241Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.241Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:46.242Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:52:51.151Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.081Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.081Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.082Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.082Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.082Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.082Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.082Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.082Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:53:11.082Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.864Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.865Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.865Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.865Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.865Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.865Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.866Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.866Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:36.866Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.002Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.003Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.003Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.003Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.003Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.003Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.003Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.004Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:55:42.004Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.962Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.962Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.962Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.962Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.962Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.963Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.963Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.963Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:58:45.963Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.096Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.096Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.097Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.097Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.097Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.097Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.097Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.097Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:20.097Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.546Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.546Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.546Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.546Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.546Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.546Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.547Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.547Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:25.547Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.143Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.144Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.144Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.144Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.144Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.144Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.144Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.144Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:31.144Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.338Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.338Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.338Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.338Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.339Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.339Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.339Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.339Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:36.339Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.632Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.633Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.633Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.633Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.634Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.634Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.634Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.634Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T15:59:55.634Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:14.997Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.246Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.246Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.246Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.247Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.247Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.247Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.247Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.247Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:22.247Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.659Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.659Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.659Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.660Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.660Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.660Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.660Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.660Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:00:50.660Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.561Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.561Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.561Z agent=session-7d6d5388-3cd4-431a-b198-e5a85bf0a413 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.562Z agent=session-b0e486ee-8eb3-49ed-8a6a-cc6eba8a184b scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.562Z agent=session-78a6b762-f224-4e18-a44c-f8254aeee83f scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.562Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.562Z agent=session-3a9ceeee-df75-4616-b7ee-e8820ba96adf scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.562Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-24T16:01:02.562Z agent=session-a4ad0e76-a8d1-451b-8db8-8509b9cae60a scope=? result=SKIP_NO_VIEW
+2026-12-25T11:54:21.664Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-25T11:54:21.949Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-25T11:54:59.247Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-25T11:54:59.504Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-25T11:54:59.505Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-25T11:55:06.116Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-25T11:55:06.375Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-25T11:55:06.376Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-25T11:55:06.377Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-25T13:24:53.510Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T13:24:53.774Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-25T13:24:53.774Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-25T13:24:53.774Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-25T13:24:53.775Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T14:12:35.973Z agent=session-a541af4e-1de4-49fe-8f77-260f873f6175 scope=? result=SKIP_NO_VIEW
+2026-12-25T14:12:35.973Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-25T14:12:35.973Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-25T14:12:35.973Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T14:16:37.246Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T14:16:37.504Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:00:01.464Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:00:01.759Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:00:01.759Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:11:16.164Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:11:16.164Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:12:18.726Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:12:18.726Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:12:20.010Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:12:20.010Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:28:52.687Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:28:52.944Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:28:52.944Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:28:52.944Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:31:56.229Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:31:56.229Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:31:56.229Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:46:41.774Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:46:42.045Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:47:52.140Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:47:52.400Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:47:52.401Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:51:19.600Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:51:19.857Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:51:19.857Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T15:51:19.857Z agent=session-45b40f8e-6ea9-49ef-889f-db27c6f057a7 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:12:21.020Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:12:21.372Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:12:33.729Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:12:33.984Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:12:33.985Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:18:18.817Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:18:19.075Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:18:19.075Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-25T16:18:19.075Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T00:29:01.329Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T00:29:01.707Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T12:41:35.820Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T12:41:36.080Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T12:41:36.081Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T13:21:08.913Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T13:21:09.420Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T13:21:58.288Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T13:21:58.550Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T13:21:58.551Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:38.939Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:39.209Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:39.209Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:39.210Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:42.354Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:42.620Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:42.621Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:42.621Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:42.622Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:43.484Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:43.751Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:43.753Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:43.754Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:43.754Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T14:26:43.755Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:00:01.319Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:00:01.618Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:00:01.618Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:00:01.618Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:00:01.618Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:00:01.618Z agent=session-639d1f5e-1bee-4df7-a871-380e3b549df5 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:00:01.618Z agent=session-cf36747a-4b18-446e-9558-4cae1d6aa663 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:04:50.221Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:04:50.726Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:05:48.211Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:05:48.466Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:05:48.467Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:32.690Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:32.961Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:32.961Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:32.961Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:33.405Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:33.660Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:33.660Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:33.660Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:33.660Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:43.334Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:43.602Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:43.602Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:43.602Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:43.602Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T15:24:43.603Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:33.602Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:33.602Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:33.602Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:33.602Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:33.603Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.434Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.435Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.435Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.435Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.435Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.792Z agent=session-fe8e775b-a6f1-4c4a-8370-7beb49482701 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.792Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.792Z agent=session-fa2e2840-a54e-4516-81d2-00498284fdb0 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.793Z agent=session-2cc5ba6f-9622-4c66-9d0b-93d4e3f7b075 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:23:37.793Z agent=session-d6c92eb4-635c-4984-9a11-b9a2e4440453 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:47:27.500Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T16:47:27.857Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T18:08:54.753Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-26T18:08:55.139Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-27T01:04:31.464Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-27T01:04:31.833Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-27T04:45:26.461Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T04:45:26.718Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-27T04:45:26.719Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:19:17.615Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:19:17.874Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:19:17.875Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:19:17.875Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:26:38.484Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:26:38.484Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:26:38.484Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:34:39.554Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:34:39.867Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:34:47.261Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:34:47.520Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:34:47.520Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:39:10.585Z agent=25cacc91-eed9-48d1-b663-eebd35afd786 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:39:10.602Z agent=dc63e3ce-cad1-49e1-823b-25fe4310eddc scope=? result=SKIP_NO_VIEW
+2026-12-27T05:39:10.856Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:39:10.856Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:39:10.856Z agent=25cacc91-eed9-48d1-b663-eebd35afd786 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:39:10.856Z agent=dc63e3ce-cad1-49e1-823b-25fe4310eddc scope=? result=SKIP_NO_VIEW
+2026-12-27T05:40:07.076Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:40:07.077Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T05:40:07.077Z agent=dc63e3ce-cad1-49e1-823b-25fe4310eddc scope=? result=SKIP_NO_VIEW
+2026-12-27T05:40:27.885Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T05:40:27.886Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:08.844Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:09.227Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:52.539Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:52.796Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:52.797Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:53.651Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:53.919Z agent=session-916ffa16-65c8-47f5-9c17-798849109050 scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:53.920Z agent=session-e6759202-b295-4559-af6f-a140993853dd scope=? result=SKIP_NO_VIEW
+2026-12-27T06:19:53.920Z agent=session-d7991832-6ab7-4d06-b65e-098fdff4e9e3 scope=? result=SKIP_NO_VIEW

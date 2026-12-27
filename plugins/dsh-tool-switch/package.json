@@ -1,0 +1,20 @@
+{
+  "name": "dsh-tool-switch",
+  "version": "0.2.1",
+  "description": "Per-session tool visibility switch for DSH: a button under the composer, grouped tool picker, applied to live sessions.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "lib/", "icon.svg", "cordis.patch.yml", "README.md"],
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "cordis", "tools", "plugin"],
+  "license": "MIT",
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-conversation"] }
+  }
+}

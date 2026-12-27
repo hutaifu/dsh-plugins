@@ -1,0 +1,23 @@
+# dsh-tools-mcp-server bundle patch: auto-activates the plugin row in any profile
+# that installs this package. The user's own cordis.patch.yml may still override
+# or disable this row by id.
+#
+# ★ 格式：必须是 `- insert:` 下面挂条目列表。写成裸列表项（`- id: ...`）不会
+#   被当成插件行插入——第一版就这么写，结果 package.json 里有依赖、
+#   cordis.patch.yml 里却查不到这一行，插件永远不加载。
+#   对照样本：dsh-nuphus-mcp/cordis.patch.yml。
+- insert:
+    - id: dsh-tools-mcp-server
+      name: 'dsh-tools-mcp-server'
+      config:
+        port: 8766
+        host: 127.0.0.1
+        # 空 = 暴露全部工具。填前缀可只暴露某几类（如 vision_、bili_）。
+        allowPrefixes: []
+        # 精确拒绝某些工具名（在 allowPrefixes 之后生效）。
+        denyNames: []
+        toolCallTimeoutMs: 120000
+        # 端口记在哪个文件（空 = 默认 ~/.dsh/dsh-tools-mcp-server/server.json）。
+        stateFile: ''
+        # 调试：把工具结果的形状写到这个文件（空 = 不写）。
+        debugDumpPath: ''

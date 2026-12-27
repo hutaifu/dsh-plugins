@@ -1,0 +1,19 @@
+# dsh-vcp-memory bundle patch
+#
+# 把「VCP 推送层」插进 profile 的插件树。
+# 装法：dsh plugin --profile <profile> add <本包路径>
+# 装完要重启 DSH（宿主半只在进程启动时加载一次）。
+#
+# config 里所有项都可选：
+#   hub / soul / sessions   三个目录；留空按 环境变量 > <hub>/echo.config.json > D:/AI 推断
+#   order (132)             vcp:now 段的位置，排在 agent:self(130) 之后
+#   top (3)                 每轮最多挑几条旧事
+#   maxBytes (2048)         vcp:now 段的字节预算，超了会显式写「已截断」
+#   recall (true)           关掉就只注入时钟/账本/索引，不做检索
+#   autoIndex (true)        日志比索引新时，每 10 分钟跑一次 memindex.mjs
+#   includeSubagents (false) 子会话不注入
+- insert:
+    - id: vcp-memory
+      name: dsh-vcp-memory
+      config:
+        enabled: true

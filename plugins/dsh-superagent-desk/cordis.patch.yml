@@ -1,0 +1,6 @@
+# dsh-superagent-desk 的 bundle 自带 patch：形状照 dsh-hippocampus/dsh-feiyu-voice（实测能激活的活例）——
+# insert 一个 {id, name} 行进插件树。bundle 数组里只有包名 = 只「提供」包；没有这一行 = 没有实例。
+# id 用 sa-desk（不与任何现有 entry 撞名；撞 id 会让 cordis 整棵树报错）。
+- insert:
+    - id: sa-desk
+      name: dsh-superagent-desk

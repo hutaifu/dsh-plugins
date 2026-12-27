@@ -1,0 +1,29 @@
+{
+  "name": "dsh-world-model",
+  "version": "0.3.0",
+  "description": "因果世界模型 v0.3：把实体/概念/事件与因果边存成持久图，支持预测、反事实、影响评估与归因解释；v0.3 新增 world_sync，从结构层情节自动入因果图，补齐空转。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

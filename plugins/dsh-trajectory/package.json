@@ -1,0 +1,31 @@
+{
+  "name": "dsh-trajectory",
+  "version": "0.3.10",
+  "description": "步级过程信号与执行监控：给长任务逐步记指纹账，事中检测空转/无进展/漂移并配对错误-恢复，关闭时给出候选决定性步归因，补上现有栈只有结果级信号的空白。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

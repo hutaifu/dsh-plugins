@@ -1,0 +1,38 @@
+{
+  "name": "dsh-tools-mcp-server",
+  "version": "0.1.0",
+  "description": "DSH plugin: expose the host's own tools (ctx.tools) as an MCP server so an NTR/ACP agent can call them.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "mcp",
+    "model-context-protocol",
+    "tools",
+    "ntr",
+    "acp",
+    "dsh-plugin",
+    "cordis"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

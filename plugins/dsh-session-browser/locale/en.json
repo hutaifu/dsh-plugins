@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session browser",
+    "description": "Gives the agent the session's own right-sidebar browser. Every turn the plugin reports which page is open (title and URL), and one `browser` tool reads the page text, clicks an element, types into a field, scrolls, lists links, and navigates — no CDP, no debugging port. Open the browser panel (the globe icon in the right sidebar) first: the plugin drives the page you already opened and never opens one by itself. The same tool is listed to NTR/ACP agents through the DSH MCP bridge, so an external agent can drive the sidebar page too. Only the visible page text is read; the plugin never reads credentials you type."
+  }
+}

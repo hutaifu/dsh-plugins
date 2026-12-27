@@ -1,0 +1,29 @@
+{
+  "name": "dsh-self-model",
+  "version": "0.1.0",
+  "description": "动态能力自画像：记录自己擅长什么、不擅长什么、该避开什么，每条带真实证据、随结果演化，注入提示让智能体对自己能力的边界有数。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

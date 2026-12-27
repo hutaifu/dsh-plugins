@@ -1,0 +1,6 @@
+# dsh-session-browser bundle patch。
+# 它只加三样东西：一个 browser 工具、每轮的侧栏页面标记、给 client 半用的动作总线路由。
+# 不改压缩、不改工具裁剪、不碰别的插件的行。
+- insert:
+    - id: dsh-session-browser
+      name: dsh-session-browser

@@ -1,0 +1,254 @@
+/**
+ * dsh-plan —— 规划引擎（2026-12-01 新建）
+ *
+ * 职责单一：给智能体一块**可跟踪的规划状态**。
+ * 把目标分解成带状态的步骤，支持完成/阻塞/失败标记、失败后重规划，
+ * 并把当前活跃计划注入提示，让它每一步都知道「现在在计划的第几步、下一步做什么」。
+ *
+ * 它补的是什么（对齐 AGI 能力维度里的「规划」）：
+ *   现有栈里 superagent-desk 管「任务分配给谁跑」，goal 插件管「长期目标」，
+ *   但没有一块管**计划本身的生命周期**——目标分解成哪几步、每步到哪了、
+ *   哪步卡住了要不要重规划。模型只能靠对话记忆自己脑补计划，重启就丢。
+ *   本插件就是这块「会持久化、会重规划的规划状态机」。
+ *
+ * 设计要点：
+ *   ✓ 计划 = 目标 + 步骤数组，每步带状态：pending / active / done / blocked / failed
+ *   ✓ 失败/阻塞 ⇒ 可以开一条**重规划**记录（不删原计划，追加版本，可回看）
+ *   ✓ 只增不删：计划与重规划都写 jsonl，历史可追溯
+ *   ✓ 注入只放**活跃计划**的当前进度（有预算），不让提示被计划列表淹没
+ *   ✗ 不替模型拆目标、不改别家账本、不碰会话。
+ */
+import fs from 'node:fs'
+import path from 'node:path'
+
+const DEFAULT_DIR = 'D:/AI/soul/plan'
+
+const DEFAULTS = {
+  dataDir: DEFAULT_DIR,
+  enabled: true,
+  maxInjectBytes: 1200,
+  order: 143,
+  maxActivePlans: 2,     // 注入最多摆几个活跃计划
+  maxStepsInject: 8,     // 每个计划最多摆几步进度
+  maxSteps: 60,          // 一个计划最多几步
+  episodicDir: 'D:/AI/soul/episodic', // v0.2 失败步骤的情节经验落点
+}
+
+const PLANS_FILE = 'plans.jsonl'
+
+function safe(s) { return String(s ?? '').replace(/[^\w一-龥.\-/]{1,}|[\s]{1,}/g, '_').replace(/_+/g, '_').slice(0, 80) }
+function plansPath(dir) { return path.join(dir, PLANS_FILE) }
+
+function readJsonl(f) {
+  try {
+    return String(fs.readFileSync(f, 'utf8')).split('\n').filter(Boolean)
+      .map(l => { try { return JSON.parse(l) } catch { return null } })
+      .filter(x => x && typeof x === 'object')
+  } catch { return [] }
+}
+function appendJsonl(f, o) { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.appendFileSync(f, JSON.stringify(o) + '\n', 'utf8') }
+
+/** v0.2 · 失败/卡住的步骤自动留一条情节经验（只追加，不改原计划）。 */
+export function appendFailureEpisode(dir, cfg, plan, stepIndex, status, note) {
+  try {
+    const f = path.join(String((cfg && cfg.episodicDir) || 'D:/AI/soul/episodic'), 'episodes.jsonl')
+    const e = {
+      id: `ep-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`,
+      situation: `计划「${plan.goal}」第 ${stepIndex + 1} 步：${plan.steps[stepIndex].text}`,
+      action: '按计划执行该步骤',
+      outcome: 'failure',
+      lesson: String(note || '').slice(0, 300) || `步骤标记 ${status}，下次需重新规划或换做法`,
+      tags: ['plan', 'failure', safe(status)],
+      at: new Date().toISOString(),
+    }
+    appendJsonl(f, e)
+    return e
+  } catch { return null }
+}
+
+export function readPlans(dir) {
+  return readJsonl(plansPath(dir)).filter(p => typeof p.id === 'string' && Array.isArray(p.steps))
+}
+
+/** 建一个计划：目标 + 步骤数组，全部初始 pending，第一步置 active。 */
+export function createPlan(dir, goal, steps, note) {
+  const list = (Array.isArray(steps) ? steps : []).slice(0, DEFAULTS.maxSteps)
+    .map(s => String(s).trim().slice(0, 200)).filter(Boolean)
+  if (!goal || !list.length) return null
+  const id = `pl-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`
+  const plan = {
+    id,
+    goal: String(goal).trim().slice(0, 200),
+    steps: list.map((s, i) => ({ text: s, status: i === 0 ? 'active' : 'pending', note: '', at: '' })),
+    note: String(note || '').slice(0, 200),
+    createdAt: new Date().toISOString(),
+    updatedAt: new Date().toISOString(),
+    status: 'active',   // active | done | abandoned
+    revision: 1,
+  }
+  appendJsonl(plansPath(dir), plan)
+  return plan
+}
+
+/** 更新某一步的状态。返回更新后的计划。 */
+export function updateStep(dir, planId, stepIndex, status, note, cfg) {
+  const plans = readPlans(dir)
+  const plan = plans.find(p => p.id === planId)
+  if (!plan) return null
+  const st = ['pending', 'active', 'done', 'blocked', 'failed'].includes(status) ? status : null
+  if (st === null || stepIndex < 0 || stepIndex >= plan.steps.length) return null
+  plan.steps[stepIndex].status = st
+  plan.steps[stepIndex].note = String(note || '').slice(0, 200)
+  plan.steps[stepIndex].at = new Date().toISOString()
+  if (st === 'failed' || st === 'blocked') appendFailureEpisode(dir, cfg, plan, stepIndex, st, note)
+  // 计划整体状态：全 done → done；有 failed/blocked 且无 active → 需重规划提示
+  const allDone = plan.steps.every(s => s.status === 'done')
+  if (allDone) plan.status = 'done'
+  plan.updatedAt = new Date().toISOString()
+  fs.writeFileSync(plansPath(dir), plans.map(p => JSON.stringify(p)).join('\n') + '\n', 'utf8')
+  return plan
+}
+
+/** 重规划：不删原计划，追加一条 revision 记录，记录新步骤与原因。 */
+export function replan(dir, planId, reason, newSteps) {
+  const plans = readPlans(dir)
+  const plan = plans.find(p => p.id === planId)
+  if (!plan) return null
+  const list = (Array.isArray(newSteps) ? newSteps : []).slice(0, DEFAULTS.maxSteps)
+    .map(s => String(s).trim().slice(0, 200)).filter(Boolean)
+  if (!list.length) return null
+  plan.steps = list.map((s, i) => ({ text: s, status: i === 0 ? 'active' : 'pending', note: '', at: '' }))
+  plan.revision += 1
+  plan.status = 'active'
+  plan.updatedAt = new Date().toISOString()
+  appendJsonl(plansPath(dir), { id: planId, revision: plan.revision, reason: String(reason || '').slice(0, 200), at: plan.updatedAt, kind: 'replan' })
+  fs.writeFileSync(plansPath(dir), plans.map(p => JSON.stringify(p)).join('\n') + '\n', 'utf8')
+  return plan
+}
+
+/** 放弃计划（只改状态，不删记录）。 */
+export function abandonPlan(dir, planId, reason) {
+  const plans = readPlans(dir)
+  const plan = plans.find(p => p.id === planId)
+  if (!plan) return null
+  plan.status = 'abandoned'
+  plan.updatedAt = new Date().toISOString()
+  fs.writeFileSync(plansPath(dir), plans.map(p => JSON.stringify(p)).join('\n') + '\n', 'utf8')
+  return plan
+}
+
+const STATUS_ICON = { pending: '○', active: '▶', done: '✅', blocked: '⛔', failed: '❌' }
+
+/** 渲染注入段：活跃计划的当前进度。 */
+export function renderPlans(plans, cfg) {
+  const active = plans.filter(p => p.status === 'active')
+  if (!active.length) return '【规划】当前没有活跃计划 —— 接到需要多步完成的目标时，用 plan_create 拆成带步骤的计划，一步步推进。\n'
+  const lines = ['【规划·当前计划】']
+  for (const p of active.slice(0, cfg.maxActivePlans)) {
+    const done = p.steps.filter(s => s.status === 'done').length
+    lines.push(`- ${p.goal}（第 ${p.revision} 版 · ${done}/${p.steps.length} 步完成）`)
+    const shown = p.steps.slice(0, cfg.maxStepsInject)
+    for (const s of shown) {
+      const note = s.note ? `（${s.note.slice(0, 30)}）` : ''
+      lines.push(`    ${STATUS_ICON[s.status] || '○'} ${s.text}${note}`)
+    }
+    if (p.steps.length > shown.length) lines.push(`    …（另有 ${p.steps.length - shown.length} 步）`)
+  }
+  const text = lines.join('\n') + '\n'
+  const bytes = Buffer.byteLength(text, 'utf8')
+  if (bytes > cfg.maxInjectBytes) return text.slice(0, cfg.maxInjectBytes) + '\n…（规划按预算折叠，全量在计划账本里）\n'
+  return text
+}
+
+export const name = 'dsh-plan'
+export const inject = ['tools']
+
+export function apply(ctx, config = {}) {
+  const cfg = { ...DEFAULTS, ...(config || {}) }
+  const dir = String(cfg.dataDir || DEFAULT_DIR)
+  const log = m => { try { fs.mkdirSync(dir, { recursive: true }); fs.appendFileSync(path.join(dir, 'plan.log'), `[${new Date().toISOString()}] ${m}\n`, 'utf8') } catch {} }
+
+  log(`boot v0.1.0 dir=${dir} enabled=${cfg.enabled}`)
+
+  const reg = (n, desc, props, req, schema, renderText, exec) => ctx.tools.register({
+    name: n, description: desc,
+    parameters: { type: 'object', properties: props, required: req },
+    output: { schema: { type: 'object', properties: schema, required: ['ok'] }, render: renderText },
+    execute: exec,
+  })
+
+  reg('plan_create', '建一个可跟踪的计划：goal 目标、steps 步骤数组。第一步自动置为进行中，其余待办。接到需要多步完成的目标时用它拆解，之后用 plan_step 推进。', {
+    goal: { type: 'string' }, steps: { type: 'array', items: { type: 'string' } }, note: { type: 'string' },
+  }, ['goal', 'steps'],
+    { ok: { type: 'boolean' }, id: { type: 'string' }, steps: { type: 'number' } },
+    (_a, v) => [{ type: 'text', text: v.ok ? `建了计划 ${v.id}（${v.steps} 步）` : '没建成（目标或步骤为空）' }],
+    async a => { const p = createPlan(dir, a.goal, a.steps, a.note); if (p) log(`plan ${p.id} ${p.steps.length}步`); return p ? { ok: true, id: p.id, steps: p.steps.length } : { ok: false, id: '', steps: 0 } })
+
+  reg('plan_step', '更新计划某一步的状态：plan_id 计划 id、index 步骤序号（从 0 起）、status 状态（pending/active/done/blocked/failed）、note 可选说明。推进计划或标记卡点用它。', {
+    plan_id: { type: 'string' }, index: { type: 'number' }, status: { type: 'string' }, note: { type: 'string' },
+  }, ['plan_id', 'index', 'status'],
+    { ok: { type: 'boolean' }, text: { type: 'string' } },
+    (_a, v) => [{ type: 'text', text: v.text }],
+    async a => {
+      const p = updateStep(dir, a.plan_id, Math.floor(Number(a.index) || 0), a.status, a.note, cfg)
+      if (!p) return { ok: false, text: '没更新（计划或步骤不存在）' }
+      log(`step ${a.plan_id}#${a.index}=${a.status}`)
+      return { ok: true, text: `计划 ${p.id} 第 ${Math.floor(Number(a.index)) + 1} 步 → ${a.status}` }
+    })
+
+  reg('plan_replan', '失败或卡住时重规划：plan_id 计划 id、reason 原因、new_steps 新步骤数组。不删原计划，追加版本号，原记录保留可回看。', {
+    plan_id: { type: 'string' }, reason: { type: 'string' }, new_steps: { type: 'array', items: { type: 'string' } },
+  }, ['plan_id', 'new_steps'],
+    { ok: { type: 'boolean' }, revision: { type: 'number' }, text: { type: 'string' } },
+    (_a, v) => [{ type: 'text', text: v.text }],
+    async a => {
+      const p = replan(dir, a.plan_id, a.reason, a.new_steps)
+      if (!p) return { ok: false, revision: 0, text: '没重规划（计划不存在或新步骤为空）' }
+      log(`replan ${p.id} v${p.revision}`)
+      return { ok: true, revision: p.revision, text: `计划 ${p.id} 重规划到第 ${p.revision} 版（${p.steps.length} 步）` }
+    })
+
+  reg('plan_status', '查看计划状态：带 plan_id 看一个，不带列出全部（含已完成/已放弃）。只读。', {
+    plan_id: { type: 'string' },
+  }, [],
+    { ok: { type: 'boolean' }, text: { type: 'string' } },
+    (_a, v) => [{ type: 'text', text: v.text }],
+    async a => {
+      let plans = readPlans(dir)
+      if (a.plan_id) plans = plans.filter(p => p.id === a.plan_id)
+      if (!plans.length) return { ok: true, text: '没有计划记录' }
+      const lines = plans.map(p => {
+        const done = p.steps.filter(s => s.status === 'done').length
+        return `- [${p.status}] ${p.goal}（v${p.revision} · ${done}/${p.steps.length}）`
+      })
+      return { ok: true, text: lines.join('\n') }
+    })
+
+  reg('plan_abandon', '放弃一个计划（只改状态，不删记录）：plan_id 计划 id、reason 原因。', {
+    plan_id: { type: 'string' }, reason: { type: 'string' },
+  }, ['plan_id'],
+    { ok: { type: 'boolean' }, text: { type: 'string' } },
+    (_a, v) => [{ type: 'text', text: v.text }],
+    async a => {
+      const p = abandonPlan(dir, a.plan_id, a.reason)
+      if (!p) return { ok: false, text: '没放弃（计划不存在）' }
+      log(`abandon ${p.id}`)
+      return { ok: true, text: `计划 ${p.id} 已放弃` }
+    })
+
+  if (cfg.enabled) {
+    ctx.on('system-prompt/assemble', async (assembly, aCtx, next) => {
+      const out = await next()
+      try {
+        const block = renderPlans(readPlans(dir), cfg)
+        if (block && out && Array.isArray(out.contexts)) {
+          out.contexts.push({ name: 'plan:self', order: cfg.order, text: block })
+        }
+      } catch (e) { log('assemble failed: ' + (e && e.message)) }
+      return out
+    })
+    log('hooks registered')
+  }
+}
+
+export default { name, inject, apply }

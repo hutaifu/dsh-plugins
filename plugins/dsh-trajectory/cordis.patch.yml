@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-trajectory
+      name: 'dsh-trajectory'
+      config:
+        dataDir: 'D:/AI/soul/trajectory'
+        enabled: true
+        maxInjectBytes: 900
+        order: 151
+        thrashRepeat: 3
+        noProgressSteps: 8
+        driftThreshold: 0.06

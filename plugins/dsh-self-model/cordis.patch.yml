@@ -1,0 +1,10 @@
+- insert:
+    - id: dsh-self-model
+      name: 'dsh-self-model'
+      config:
+        dataDir: 'D:/AI/soul/selfmodel'
+        enabled: true
+        maxInjectBytes: 1200
+        order: 145
+        maxItemsInject: 6
+        minEvidenceToPromote: 1

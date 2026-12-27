@@ -1,0 +1,16 @@
+- insert:
+    - id: dsh-workspace
+      name: 'dsh-workspace'
+      config:
+        dataDir: 'D:/AI/soul/workspace'
+        enabled: true
+        maxInjectBytes: 800
+        order: 131
+        topN: 3
+        perSource: 4
+        halfLifeDays: 7
+        trimEnabled: true
+        trimDryRun: false
+        trimMinKeep: 4
+        trimMinBytes: 200
+        trimScoreThreshold: 0.18

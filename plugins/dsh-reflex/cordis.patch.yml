@@ -1,0 +1,13 @@
+- insert:
+    - id: dsh-reflex
+      name: 'dsh-reflex'
+      config:
+        dataDir: 'D:/AI/soul/reflex'
+        soulDir: 'D:/AI/soul'
+        enabled: true
+        maxInjectBytes: 460
+        order: 154
+        staleDays: 3
+        nudgeCap: 3
+        maxNudgesPerTurn: 1
+        minRecordsLive: 1

@@ -1,0 +1,29 @@
+{
+  "name": "dsh-reflex",
+  "version": "0.1.1",
+  "description": "能力接线与服从率：扫描各认知账本判死活，每轮只推一条具体动作并核对是否真去做，量出「提醒有没有变成行为」，对提醒无效的能力自动停推并标明需要接自动触发器。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "license": "MIT"
+}

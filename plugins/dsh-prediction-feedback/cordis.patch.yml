@@ -1,0 +1,12 @@
+- insert:
+    - id: dsh-prediction-feedback
+      name: 'dsh-prediction-feedback'
+      config:
+        dataDir: 'D:/AI/soul/predictfb'
+        enabled: true
+        maxInjectBytes: 1100
+        order: 146
+        minSamples: 2
+        maxInjectPredictions: 4
+        feedbackHub: 'D:/AI/memory/hub'
+        feedbackEnabled: true

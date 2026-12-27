@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "minRuns": 3,
+    "minSuccessRate": 0.95,
+    "maxRegressionRate": 0.05,
+    "minTokenImprovement": 0.05,
+    "requireJudge": true,
+    "autoPromote": false
+  },
+  "models": {}
+}

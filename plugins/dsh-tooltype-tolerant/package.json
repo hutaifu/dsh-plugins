@@ -1,0 +1,29 @@
+{
+  "name": "dsh-tooltype-tolerant",
+  "version": "1.0.0",
+  "description": "Coerce model-serialized string arguments back to declared tool parameter types (number/integer/boolean/array/object) at tools/pre-execute, fixing must-be-a-number/array/object errors across all tools at once.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

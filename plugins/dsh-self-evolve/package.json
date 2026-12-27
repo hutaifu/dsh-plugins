@@ -1,0 +1,20 @@
+{
+  "name": "dsh-self-evolve",
+  "version": "0.3.0",
+  "description": "自我迭代闭环：把显式反馈经验证/淘汰后落成可审计、可回滚、会收敛的规则文件（agent 层，不碰模型权重与 vcp-memory 召回）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "engines": {
+      "dsh": ">=0.2.0-rc.1"
+    }
+  },
+  "license": "MIT"
+}

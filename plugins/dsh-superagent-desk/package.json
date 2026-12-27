@@ -1,0 +1,32 @@
+{
+  "name": "dsh-superagent-desk",
+  "version": "0.1.0",
+  "description": "superagent 看板：统一窗口管所有会话，任务自动分配，分任务分模型（light=免费车道/standard=x0.25/heavy=x1），影子闸默认，哈希链审计。思想来源：官方 Super-agent 设计探索 + kira905 大管家运维纪律（均为借鉴重写，非其代码）。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/dsh-llm": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true },
+    "@deepseek-ai/dsh-llm": { "optional": true }
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check lib/store.mjs && node --check lib/audit.mjs && node --check lib/autonomy.mjs && node --check lib/tiers.mjs && node --check lib/tickets.mjs && node --check lib/router.mjs && node --check lib/liveness.mjs",
+    "test": "node test/run.mjs"
+  },
+  "license": "MIT"
+}

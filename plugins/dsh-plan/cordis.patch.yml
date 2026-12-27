@@ -1,0 +1,14 @@
+- insert:
+    - id: dsh-plan
+      name: 'dsh-plan'
+      config:
+        dataDir: 'D:/AI/soul/plan'
+        enabled: true
+        maxInjectBytes: 1200
+        order: 143
+        maxActivePlans: 2
+        maxStepsInject: 8
+        episodicDir: 'D:/AI/soul/episodic'
+        maxDecisionsInject: 5
+        driftLow: 0.08
+        driftSteps: 3

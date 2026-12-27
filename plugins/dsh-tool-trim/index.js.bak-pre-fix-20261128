@@ -1,0 +1,127 @@
+/**
+ * dsh-tool-trim —— 用官方的 per-agent 工具限制，把「512 个会话里从未调用过」的工具
+ * 从模型可见集合里去掉。
+ *
+ * ★ 为什么需要它（实测 2026-11-20）
+ * --------------------------------
+ * 当前会话每轮都发 92 个工具的 schema，合计 88,096 B ≈ 25,911 token。
+ * 拆开看，26 个工具在**全部 512 个会话日志**里一次都没被调用过，
+ * 它们白占 15,577 B ≈ 4,581 token —— 每轮都白付。
+ *
+ * 那些工具本身没问题（browser_type / vision_trace / schedule_edit 都是正经能力），
+ * 只是「此刻用不上」。它们应该**在外部清单里待命**，而不是每轮挂在模型眼前。
+ *
+ * ★ 为什么用 ctx.tools.restrict() 而不是关插件
+ * -------------------------------------------
+ * `ctx.tools.restrict({ deny })` 是 `@deepseek-ai/dsh-tools` 的官方接口：
+ *   - README:「applies an allow or deny mask to the global tools one agent inherits」
+ *   - README:「Restrictions that hide tools remove their entire schema cost for that agent」
+ *   - 类型定义：`restrict(filter: ToolRestriction): () => void`（返回精确的 disposer）
+ *   - 限制**相交**（多次调用叠加），**scope-local 注册的工具不受影响**
+ *   - ★ 必须在**有 scope 的上下文**里调用（`agent.ctx`）：
+ *     全局调用会抛 "tools.restrict() requires a scoped context (agent.ctx):
+ *     a context-global restriction would mask every agent"
+ *
+ * ★ 为什么这不影响「随时能用」
+ * ----------------------------
+ * restrict 只是**从模型可见集合里移除**，不是卸载插件：
+ *   - 插件仍在跑，工具仍注册着（`ctx.tools.get(name, scope)` 在该 scope 下读作 absent，
+ *     但别的 scope / 全局视图不受影响）
+ *   - 需要某个被隐藏的工具时，可以 dispose 掉这个限制，或临时
+ *     `ctx.tools.register()` 一个同名 scoped 工具
+ * 所以「外部清单」是**真的清单**：deny 名单写在这里，需要时再放开。
+ *
+ * ★ 名单从哪来
+ * ------------
+ * `deny.json` —— 由 `D:\dsh-workspace\_ctx\options.mjs` 从 512 个会话日志实测生成。
+ * 每条都记着「在 512 个会话里被调用 0 次」，不是猜的。
+ */
+
+import { readFileSync, appendFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const name = 'dsh-tool-trim';
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+
+/** 默认配置：deny 名单从同目录的 deny.json 读。 */
+export const Config = undefined;
+
+/** 审计日志路径：每次 agent/created 都记一行，用来证明「谁被裁了」。 */
+const AUDIT_PATH = join(HERE, 'audit.log');
+
+/** 往审计日志追一行。写失败不影响裁剪本身。 */
+function audit(line) {
+  try {
+    appendFileSync(AUDIT_PATH, line + '\n', 'utf8');
+  } catch {
+    /* 审计是锦上添花，失败不冒泡 */
+  }
+}
+
+/** 读 deny 名单。读不到就**不裁**（宁可多付 token，也不要因为清单坏了把工具全藏了）。 */
+function loadDenyList() {
+  try {
+    const raw = readFileSync(join(HERE, 'deny.json'), 'utf8');
+    const parsed = JSON.parse(raw);
+    const list = Array.isArray(parsed) ? parsed : parsed?.deny;
+    if (!Array.isArray(list) || list.length === 0) {
+      console.warn('[dsh-tool-trim] deny.json 为空或格式不对 —— 不裁剪');
+      return [];
+    }
+    return list.filter((n) => typeof n === 'string' && n.length > 0);
+  } catch (err) {
+    console.warn('[dsh-tool-trim] 读不到 deny.json —— 不裁剪:', err?.message ?? err);
+    return [];
+  }
+}
+
+export function apply(ctx) {
+  const deny = loadDenyList();
+
+  // ★ 无论清单读得到读不到，都**先注册回调**。
+  //   早前的写法在 deny 为空时直接 return —— 于是 `agent/created` 根本没注册，
+  //   反向测试里那一行就炸在 "_fn is not a function"。
+  //   清单坏掉时正确行为是「注册了但不裁」，不是「什么都不做」。
+  ctx.on('agent/created', ({ agent }) => {
+    if (deny.length === 0) return;
+    try {
+      const agentCtx = agent?.ctx;
+      if (!agentCtx || typeof agentCtx.tools?.restrict !== 'function') {
+        console.warn('[dsh-tool-trim] agent.ctx 上没有 tools.restrict —— 跳过（不裁）');
+        audit(`${new Date().toISOString()} agent=${agent?.id ?? '?'} scope=? result=SKIP_NO_RESTRICT`);
+        return;
+      }
+      // 裁之前先数一遍这个 scope 自己看得见多少工具 —— 用来证明「裁前裁后差 26」。
+      // ★ schemas(scope) 的参数是**查看用的 scope**（agent），不是 ctx。
+      //   传错的话读出来的是全局视图，泄漏检测就会误报。
+      const before = agentCtx.tools.schemas?.(agent) ?? [];
+      const beforeNames = new Set(before.map((t) => t?.name));
+      const dispose = agentCtx.tools.restrict({ deny });
+      const after = agentCtx.tools.schemas?.(agent) ?? [];
+      const afterNames = new Set(after.map((t) => t?.name));
+      const gone = deny.filter((n) => beforeNames.has(n) && !afterNames.has(n));
+      const kept = deny.filter((n) => afterNames.has(n));
+      const notInScope = deny.filter((n) => !beforeNames.has(n));
+      audit(
+        `${new Date().toISOString()} agent=${agent?.id ?? '?'} ` +
+        `before=${before.length} after=${after.length} hidden=${gone.length} ` +
+        `stillVisible=${kept.length} notInScope=${notInScope.length}` +
+        (kept.length ? ` LEAK=${kept.join(',')}` : ''),
+      );
+      console.log(
+        `[dsh-tool-trim] agent "${agent?.id ?? '?'}" 隐藏 ${gone.length}/${deny.length} 个从未调用的工具` +
+        `（${before.length} → ${after.length}）`,
+      );
+      // disposer 交给 agent 的 scope 生命周期管：agent 销毁时限制自动解除。
+      // （restrict 返回的 disposer 只解除「限制」这一层，插件本身仍在全局注册工具。）
+      void dispose;
+    } catch (err) {
+      console.warn('[dsh-tool-trim] restrict 失败（不裁）:', err?.message ?? err);
+      audit(`${new Date().toISOString()} agent=${agent?.id ?? '?'} scope=? result=ERROR ${err?.message ?? err}`);
+    }
+  });
+}
+
+export default { name, apply };

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>superagent 看板</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 18px; font: 14px/1.55 system-ui, "Segoe UI", "Microsoft YaHei", sans-serif; background: #12141a; color: #dde3ee; }
+h1 { font-size: 17px; margin: 0 0 4px; }
+.sub { color: #8a93a6; font-size: 12px; margin-bottom: 14px; }
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: 14px; }
+.card { background: #1a1e28; border: 1px solid #262c3a; border-radius: 10px; padding: 10px 12px; }
+.card b { display: block; font-size: 19px; }
+.card span { color: #8a93a6; font-size: 11px; }
+.gate-ok { color: #6fd08c; } .gate-shadow { color: #e6b450; } .audit-ok { color: #6fd08c; } .audit-bad { color: #ff7b7b; }
+table { width: 100%; border-collapse: collapse; background: #1a1e28; border-radius: 10px; overflow: hidden; }
+th, td { padding: 7px 9px; border-bottom: 1px solid #262c3a; text-align: left; vertical-align: top; }
+th { color: #8a93a6; font-weight: 600; font-size: 12px; background: #161a23; }
+tr:last-child td { border-bottom: 0; }
+code, .mono { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 99px; font-size: 11px; border: 1px solid #2c3547; color: #aab4c8; }
+.pill.light { border-color: #2f6b46; color: #7fd8a4; } .pill.standard { border-color: #3a5d8a; color: #86b8ee; }
+.pill.heavy { border-color: #7a4b2c; color: #ecb07e; } .pill.vision { border-color: #6b3a72; color: #d791e0; }
+.st-would { color: #e6b450; } .st-running, .st-dispatched { color: #86b8ee; } .st-waiting-person { color: #d791e0; }
+.st-done { color: #7fd8a4; } .st-failed { color: #ff7b7b; } .st-triaged, .st-archived, .st-cancelled, .st-submitted { color: #8a93a6; }
+.bar { height: 8px; border-radius: 4px; background: #262c3a; overflow: hidden; display: flex; margin: 6px 0 14px; }
+.bar i { display: block; height: 100%; }
+h2 { font-size: 13px; color: #aab4c8; margin: 18px 0 6px; }
+#err { color: #ff7b7b; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div id="vcp-root">
+<h1>superagent 看板 <span class="mono" id="at"></span></h1>
+<div class="sub">一个窗口管所有工单：任务自动分档派工，机械活走便宜车道，硬骨头走强推理。Router 不干活 —— 执行都在 worker 会话。</div>
+<div class="grid">
+  <div class="card"><b id="mode">–</b><span>自主档位</span></div>
+  <div class="card"><b id="open">0</b><span>在跑的票</span></div>
+  <div class="card"><b id="shadow">0</b><span>影子账（would-dispatch）</span></div>
+  <div class="card"><b id="done">0</b><span>完成（带凭据）</span></div>
+  <div class="card"><b id="audit">–</b><span>审计链</span></div>
+</div>
+<h2>档位占比</h2>
+<div class="bar" id="tierbar"></div>
+<h2>工单</h2>
+<table><thead><tr><th>票</th><th>任务</th><th>档</th><th>车道</th><th>状态</th><th>判据（mandate.rule）</th><th>凭据</th></tr></thead><tbody id="rows"><tr><td colspan="7">加载中…</td></tr></tbody></table>
+<h2>最近审计</h2>
+<table><thead><tr><th>时间</th><th>类型</th><th>内容</th></tr></thead><tbody id="auditRows"></tbody></table>
+<div id="err"></div>
+</div>
+<script>
+const COLORS = { light: '#3f8f5e', standard: '#3a6ea5', heavy: '#b5713a', vision: '#8f57a0' };
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+async function refresh() {
+  try {
+    const [st, ad] = await Promise.all([fetch('/sa/state.json').then((r) => r.json()), fetch('/sa/audit.json?n=20').then((r) => r.json())]);
+    document.getElementById('at').textContent = st.at ?? '';
+    const g = document.getElementById('mode');
+    g.textContent = st.autonomy?.mode ?? '?';
+    g.className = st.autonomy?.mode === 'act' ? 'gate-ok' : 'gate-shadow';
+    if (st.autonomy?.mode === 'act') g.textContent = 'act 可派活'; else g.textContent = 'observe 影子';
+    const bs = st.desk?.byStatus ?? {};
+    document.getElementById('open').textContent = (bs.running ?? 0) + (bs.dispatched ?? 0) + (bs.triaged ?? 0);
+    document.getElementById('shadow').textContent = bs['would-dispatch'] ?? 0;
+    document.getElementById('done').textContent = bs.done ?? 0;
+    const a = document.getElementById('audit');
+    a.textContent = st.audit ? (st.audit.ok ? `链好 · ${st.audit.count} 条` : `断链 ${st.audit.breaks?.length ?? '?'} 处`) : '?';
+    a.className = st.audit?.ok ? 'audit-ok' : 'audit-bad';
+    const bt = st.desk?.byTier ?? {}; const total = Object.values(bt).reduce((x, y) => x + y, 0) || 1;
+    document.getElementById('tierbar').innerHTML = Object.entries(COLORS).filter(([k]) => bt[k]).map(([k, c]) => `<i title="${k} ${bt[k]}" style="width:${(bt[k] / total * 100)}%;background:${c}"></i>`).join('');
+    document.getElementById('rows').innerHTML = (st.tickets ?? []).slice().reverse().map((t) => `<tr>
+      <td class="mono">${esc(t.id)}</td><td>${esc((t.req?.text ?? '').slice(0, 60))}</td>
+      <td><span class="pill ${esc(t.mandate?.tier)}">${esc(t.mandate?.tier)}</span></td>
+      <td class="mono">${esc(t.mandate?.lane)}</td>
+      <td class="st-${esc(t.status)}">${esc(t.status)}</td>
+      <td style="color:#8a93a6">${esc(t.mandate?.rule)}</td>
+      <td class="mono">${esc((t.evidence?.ref ?? '').slice(0, 40)) || (t.status === 'done' ? '⚠缺' : '–')}</td></tr>`).join('')
+      || '<tr><td colspan="7">还没有票。在会话里说「提交工单：…」即可。</td></tr>';
+    document.getElementById('auditRows').innerHTML = (ad ?? []).slice().reverse().map((r) => `<tr>
+      <td class="mono">${esc((r.at ?? '').slice(11, 19))}</td><td class="mono">${esc(r.kind)}</td>
+      <td class="mono" style="color:#8a93a6">${esc(JSON.stringify({ ...r, at: undefined, pid: undefined, prev: undefined, hash: undefined }).slice(0, 120))}</td></tr>`).join('');
+    document.getElementById('err').textContent = '';
+  } catch (e) { document.getElementById('err').textContent = '拉状态失败：' + e; }
+}
+refresh(); setInterval(refresh, 5000);
+</script>
+</body>
+</html>
