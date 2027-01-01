@@ -1,0 +1,12 @@
+- insert:
+    - id: skydive-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      disabled: false
+      config:
+        serverName: skydive
+        transport: stdio
+        command: node
+        args: ["D:/ai模型探索/dsh-skydive-mcp/server.mjs"]
+        cwd: "D:/ai模型探索/dsh-skydive-mcp"
+        failOnStartupError: false
+        toolCallTimeoutMs: 120000

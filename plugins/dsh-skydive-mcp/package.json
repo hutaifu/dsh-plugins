@@ -1,0 +1,9 @@
+{
+  "name": "@local/dsh-skydive-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["server.mjs", "desktop.ps1", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

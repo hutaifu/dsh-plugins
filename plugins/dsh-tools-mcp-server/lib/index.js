@@ -350,14 +350,19 @@ function createMcpServer(ctx, options) {
   server.setRequestHandler(
     ListToolsRequestSchema,
     async () => {
-      const schemas = ctx.tools.schemas()
+      // DSH 0.4+ exposes ToolDefinition[] through getAll(); older builds
+      // exposed compiled JSON schemas through schemas(). Keep both paths so
+      // this bridge works across the profile upgrade.
+      const definitions = typeof ctx.tools.getAll === 'function'
+        ? ctx.tools.getAll()
+        : ctx.tools.schemas()
       const tools = []
-      for (const schema of schemas) {
-        if (!isAllowed(schema.name, options)) continue
+      for (const definition of definitions) {
+        if (!isAllowed(definition.name, options)) continue
         tools.push({
-          name: schema.name,
-          description: schema.description,
-          inputSchema: schema.parameters,
+          name: definition.name,
+          description: definition.description,
+          inputSchema: definition.parameters ?? { type: 'object', properties: {} },
         })
       }
       return { tools }
@@ -564,7 +569,6 @@ export async function apply(ctx, config = {}) {
         socket.destroy()
       }
       sockets.clear()
-      void mcpServer.close()
       httpServer.close()
     }
   })

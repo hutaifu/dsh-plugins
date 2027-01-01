@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skydive desktop control",
+    "description": "Provides Windows desktop screenshot, window discovery, mouse click, keyboard input, and window focus tools through native GDI and user32 APIs.",
+    "detail": "docs/DETAIL.md"
+  }
+}

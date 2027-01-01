@@ -181,14 +181,67 @@ export function coerceArguments(toolDef, args) {
   return changed ? out : args;
 }
 
+/**
+ * 模型 function-calling 通道把整个参数对象的每个字段值都序列化成字符串，
+ * 例如 {"limit":"100"} 或 {"query":"{\"platform\":\"host\"}"}。
+ * 先整体 JSON.parse 一次（一次性还原），再按 schema 逐字段归位。
+ */
+export function coerceFlattenedArguments(toolDef, args) {
+  if (!toolDef || !toolDef.parameters || !args || typeof args !== 'object' || Array.isArray(args)) return args;
+  const schema = toolDef.parameters;
+  if (schema.type !== 'object' || !schema.properties) return args;
+  let parsed = args;
+  if (typeof args.__raw === 'string') {
+    try {
+      const decoded = JSON.parse(args.__raw);
+      if (decoded && typeof decoded === 'object' && !Array.isArray(decoded)) parsed = decoded;
+    } catch { /* keep original */ }
+  }
+  // 若所有值都是字符串，尝试把整个对象当作 JSON 字符串解析后的结果逐字段还原。
+  // 先用 schema 直接归位（能处理 number / boolean / object / array 的字符串化值），
+  // 再对仍为字符串的 object / array 字段做一次 JSON.parse 后按 schema 归位。
+  const first = coerceArguments(toolDef, parsed);
+  const props = schema.properties;
+  let out = first;
+  let changed = first !== parsed;
+  for (const key of Object.keys(props)) {
+    const childSchema = props[key];
+    if (!childSchema || typeof childSchema !== 'object') continue;
+    const expected = childSchema.type ?? (Array.isArray(childSchema.oneOf) ? 'oneOf' : '');
+    if (expected !== 'object' && expected !== 'array' && expected !== 'oneOf') continue;
+    const value = out[key];
+    if (typeof value !== 'string') continue;
+    let decoded;
+    try { decoded = JSON.parse(value); } catch { continue; }
+    const coerced = coerceValue(decoded, childSchema);
+    if (typeMatches(coerced, childSchema)) {
+      if (out === parsed) out = { ...parsed };
+      out[key] = coerced;
+      changed = true;
+    }
+  }
+  return changed ? out : args;
+}
+
 export function apply(ctx) {
   ctx.on('tools/pre-execute', (exec, next) => {
     try {
       const def = ctx.tools.get(exec.name, exec.agent);
-      const coerced = coerceArguments(def, exec.arguments);
+      const coerced = coerceFlattenedArguments(def, exec.arguments);
       if (coerced !== exec.arguments) exec.arguments = coerced;
     } catch {
       // 归位是尽力而为：任何异常都不阻挡工具本身执行，让宿主按原样处理。
+    }
+    return next();
+  }, { prepend: true });
+  // 覆盖 tools/execute 层：即使 pre-execute 的作用域过滤没命中，也能在工具真正执行前归位。
+  ctx.on('tools/execute', (exec, next) => {
+    try {
+      const def = ctx.tools.get(exec.name, exec.agent);
+      const coerced = coerceFlattenedArguments(def, exec.arguments);
+      if (coerced !== exec.arguments) exec.arguments = coerced;
+    } catch {
+      // 同上，尽力而为。
     }
     return next();
   }, { prepend: true });

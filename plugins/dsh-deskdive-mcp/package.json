@@ -1,0 +1,10 @@
+{
+  "name": "@local/dsh-deskdive-mcp",
+  "version": "1.0.0",
+  "description": "Mount the local DeskDive desktop automation MCP server as native tools (mcp__deskdive__*).",
+  "private": true,
+  "type": "module",
+  "exports": { "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

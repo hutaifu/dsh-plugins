@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skydive 桌面控制",
+    "description": "通过 Windows 原生 GDI 和 user32 提供桌面截图、窗口发现、鼠标点击、键盘输入和窗口聚焦工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}

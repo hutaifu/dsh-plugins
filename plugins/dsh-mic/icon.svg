@@ -1,1 +1,5 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB4PSIyNCIgeT0iOCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjMwIiByeD0iOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2JkMGE4IiBzdHJva2Utd2lkdGg9IjMuMiIvPgogIDxwYXRoIGQ9Ik0xNiAzMGExNiAxNiAwIDAgMCAzMiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM3YmQwYTgiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMzIgNDZ2MTBNMjQgNTZoMTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdiZDBhOCIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="24" y="8" width="16" height="30" rx="8" fill="none" stroke="#7bd0a8" stroke-width="3.2"/>
+  <path d="M16 30a16 16 0 0 0 32 0" fill="none" stroke="#7bd0a8" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M32 46v10M24 56h16" fill="none" stroke="#7bd0a8" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,10 @@
+- insert:
+    - id: mcp-deskdive
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: deskdive
+        transport: stdio
+        command: 'D:\ai模型探索\_apps\DeskDive\deskdive.exe'
+        args: ['mcp']
+        startupTimeoutMs: 15000
+        failOnStartupError: false

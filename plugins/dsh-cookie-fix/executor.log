@@ -24,7 +24,7 @@ PermissionError: [Errno 13] Permission denied: 'D:\\Users\\NINGMEI\\AppData\\Loc
 
 [11-01 18:18:30] DSH relaunched
 [11-01 18:18:30] === executor done, task deleted ===
-[boot] 2026/11/01 ï¿½ï¿½ï¿½ï¿½ 19:11:26.73 
+[boot] 2026/11/01 ÖÜÈÕ 19:11:26.73 
 Traceback (most recent call last):
   File "D:\dsh-workspace\dsh-cookie-fix\executor.py", line 96, in <module>
     main()
@@ -35,7 +35,7 @@ Traceback (most recent call last):
          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 PermissionError: [Errno 13] Permission denied: 'D:\\dsh-workspace\\dsh-cookie-fix\\executor.log'
 [boot] exit=1 
-[boot] 2026/11/01 ï¿½ï¿½ï¿½ï¿½ 23:59:00.91 
+[boot] 2026/11/01 ÖÜÈÕ 23:59:00.91 
 Traceback (most recent call last):
   File "D:\dsh-workspace\dsh-cookie-fix\executor.py", line 96, in <module>
     main()

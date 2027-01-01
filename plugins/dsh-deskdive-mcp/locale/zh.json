@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeskDive 桌面工具",
+    "description": "把本机 DeskDive v0.5.2 的 stdio MCP 服务挂成原生工具，支持看屏、屏幕标注与带本地确认门禁的桌面操作。",
+    "detail": "docs/DETAIL.md"
+  }
+}

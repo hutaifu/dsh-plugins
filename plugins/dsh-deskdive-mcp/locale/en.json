@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeskDive desktop tools",
+    "description": "Connects the local DeskDive v0.5.2 stdio MCP server so the agent can observe the screen, annotate, and act with local confirmation gates.",
+    "detail": "docs/DETAIL.md"
+  }
+}
